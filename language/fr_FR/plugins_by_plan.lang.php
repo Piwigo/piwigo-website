@@ -116,6 +116,7 @@ $lang['premium_plugins_BatchDownloader(premium)_desc'] = 'Faire valider par un a
 $lang['premium_plugins_Downloadformatsbuttons_desc'] = 'Ajouter des boutons de choix du format de fichier à télécharger.';
 $lang['premium_plugins_DownloadLimits_desc'] = 'Limiter le nombre de téléchargements par jour';
 $lang['premium_plugins_ExpiryDate_desc'] = 'Gérer des dates d\'expiration automatique pour les fichiers';
+$lang['premium_plugins_ExportFormats_desc'] = 'Créez des boutons de téléchargement en un clic qui exportent les photos en JPG, PNG ou WebP, avec dimensions et recadrage personnalisés.';
 $lang['premium_plugins_Externalreference_desc'] = 'Ajouter une référence externe à un album. Ne peut être manipulé que depuis l’API.';
 $lang['premium_plugins_ManagePropertiesPhotos_desc'] = 'Ajouter des champs personnalisés sur vos photos';
 $lang['premium_plugins_PhotoSphere_desc'] = 'Gestion des photos panoramiques (visite virtuelle…)';

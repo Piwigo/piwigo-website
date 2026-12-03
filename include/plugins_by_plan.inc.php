@@ -109,6 +109,7 @@ $plugin_names = array(
   'Download formats buttons',
   'Download Limits',
   'Expiry Date',
+  'Export Formats',
   'External reference',
   'Manage Properties Photos',
   'PhotoSphere',
@@ -141,7 +142,7 @@ for ($i = 0; $i < 15; $i++)
 {
   $plugin_table[] = array(false, true, true, true);
 }
-for ($i = 0; $i < 13; $i++)
+for ($i = 0; $i < 14; $i++)
 {
   $plugin_table[] = array(false, false, true, true);
 }
