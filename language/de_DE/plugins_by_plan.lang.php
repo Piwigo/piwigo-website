@@ -132,3 +132,5 @@ $lang['premium_plugins_Two-factorauthentication(2FA)_desc'] = 'Mehr Sicherheit, 
 
 $lang['porg_plugins_no_results'] = 'Ups, zu Ihrer Suche wurden keine Plugins gefunden.';
 $lang['Lookup for a plugin'] = 'Plugin suchen';
+$lang['premium_plugins_ExportFormats_desc'] = 'Erstellen Sie Download-Schaltflächen, mit denen Fotos per Mausklick im JPG-, PNG- oder WebP-Format exportiert werden können – mit benutzerdefinierten Abmessungen und Ausschnitten.';
+$lang['premium_plugins_PersoAbout_desc'] = 'Die „Über uns“-Seite anpassen';
