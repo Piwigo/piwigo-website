@@ -133,3 +133,4 @@ $lang['premium_plugins_Two-factorauthentication(2FA)_desc'] = '增强安全性�
 
 $lang['porg_plugins_no_results'] = '哎呀，没有找到符合搜索条件的插件。';
 $lang['Lookup for a plugin'] = '搜索插件';
+$lang['premium_plugins_ExportFormats_desc'] = '创建一键下载按钮，支持将照片导出为 JPG、PNG 或 WebP 格式，并可自定义尺寸和裁剪方式。';
