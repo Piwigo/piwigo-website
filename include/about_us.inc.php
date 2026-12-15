@@ -9,13 +9,13 @@ $template->assign('NB_YEARS', porg_get_nb_years());
 $template->assign('NB_INSTALLATIONS', "100,000+");
 
 // 3) downloads
-$template->assign('NB_DOWNLOADS', "2,8");
+$template->assign('NB_DOWNLOADS', "4,7");
 
 // 4) extensions
-$template->assign('NB_EXTENSIONS', "599");
+$template->assign('NB_EXTENSIONS', "600+");
 
 // 5) translations
-$template->assign('NB_TRANSLATIONS', "59+");
+$template->assign('NB_TRANSLATIONS', "70+");
 
 
 $inde_image ='bloc-eu.webp';
