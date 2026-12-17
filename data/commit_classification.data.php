@@ -62,6 +62,7 @@ $commit_classification = array(
     'piwigo-clear',
     'piwigo-sylvia',
     'luciano',
+    'piwigo-macadamia',
   ),
 
   'website_repos' => array(
