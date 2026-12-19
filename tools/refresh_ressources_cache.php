@@ -47,20 +47,35 @@ define('PORG_PATH', PHPWG_PLUGINS_PATH . PORG_ID . '/');
 
 include(PORG_PATH . 'include/functions_piwigodotorg.php');
 
-$function_start_time = get_moment();
-get_tags_of(999);
-if (isset($_GET['refresh_cache']))
-{
-  echo 'get_tags_of refreshed in '.get_elapsed_time($function_start_time, get_moment()).'<br>';
-}
+// In CLI, --skip-ressources only refreshes the fast-changing caches (coding
+// activity, news). Data from ressources.piwigo.com (tags, logos, testimonials,
+// examples) rarely changes and costs 16 API calls per refresh, so it can be
+// refreshed less often, with a separate cron line. Example:
+//
+//   */5 * * * * php tools/refresh_ressources_cache.php --skip-ressources
+//   7 * * * *   php tools/refresh_ressources_cache.php
+//
+// The URL with refresh_cache always does a full refresh.
+$opt = getopt('', array('skip-ressources'));
+$refresh_ressources = !(is_array($opt) and isset($opt['skip-ressources']));
 
-foreach (get_ressources(null, true) as $ressources_type)
+if ($refresh_ressources)
 {
   $function_start_time = get_moment();
-  get_ressources($ressources_type);
+  get_tags_of(999);
   if (isset($_GET['refresh_cache']))
   {
-    echo 'get_ressources('.$ressources_type.') refreshed in '.get_elapsed_time($function_start_time, get_moment()).'<br>';
+    echo 'get_tags_of refreshed in '.get_elapsed_time($function_start_time, get_moment()).'<br>';
+  }
+
+  foreach (get_ressources(null, true) as $ressources_type)
+  {
+    $function_start_time = get_moment();
+    get_ressources($ressources_type);
+    if (isset($_GET['refresh_cache']))
+    {
+      echo 'get_ressources('.$ressources_type.') refreshed in '.get_elapsed_time($function_start_time, get_moment()).'<br>';
+    }
   }
 }
 
