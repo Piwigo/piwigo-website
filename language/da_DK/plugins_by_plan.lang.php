@@ -133,3 +133,4 @@ $lang['premium_plugins_Two-factorauthentication(2FA)_desc'] = 'Øger sikkerheden
 
 $lang['porg_plugins_no_results'] = 'Ups, ingen plugins fundet til din søgning.';
 $lang['Lookup for a plugin'] = 'Søg efter et plugin';
+$lang['premium_plugins_ExportFormats_desc'] = 'Opret ét klik-downloadknapper som eksporterer fotografier i JPG-, PNG- eller WebP-format, med skræddersyede dimensioner og beskæring.';
