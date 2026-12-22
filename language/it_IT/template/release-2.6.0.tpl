@@ -104,7 +104,7 @@
 
 <h3 id="mail_themes">Nuovi temi email</h3>
 
-<img src="https://piwigo.org/forum/uploads/147756/piwigo-2.6-email-template.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-9c0e5355.png" class="screenshot">
 
 <p>Le email inviate da Piwigo possono utilizzare il tema chiaro (come sopra) o il tema scuro. Il tema email non dipende più dal tema della galleria.</p>
 
@@ -112,7 +112,7 @@
 
 <h3 id="stats_geo">Geolocalizzazione visitatori</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-map-history.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-1038531c.png" class="screenshot">
 
 <p>In base al loro indirizzo IP, trova la posizione del tuo visitatore alla pagina [Amministrazione > Strumenti > Storico > Ricerca] con una Google map opzionale.</p>
 
@@ -152,7 +152,7 @@
 
 <h3 id="number_tags">Numero dei tag e commenti</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-menu-tags-comments.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-ff03ac13.png" class="screenshot">
 
 <p>Il numero dei tag e dei commenti sono adesso mostrati nella barramenu.</p>
 
@@ -161,7 +161,7 @@
 
 <h3 id="comment_manager">Gestione commenti</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-comment-manager.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-0575e78f.png" class="screenshot">
 
 <p>Il nuovo Gestore Commento Utente consente di gestire tutti i commenti, tra i quali i commenti convalidati.</p>
 
@@ -175,7 +175,7 @@
 
 <h3 id="edit_album">Migliorata modifica album</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-album-edit-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-3f2c4fc7.png" class="screenshot">
 
 <p>Aggiunto il link <em>"modifica questo album"</em> nella gestione dei sub-album.</p>
 

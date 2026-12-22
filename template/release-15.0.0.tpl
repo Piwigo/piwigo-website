@@ -1,6 +1,6 @@
 <section class="container-fluid">
   <div class="row text-center">
-    <img class="piwigo15-img px-0" src="https://sandbox.piwigo.com/uploads/4/y/1/4y1zzhnrnw//2024/08/06/20240806170053-1d12439b.png">
+    <img class="piwigo15-img px-0" src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222170436-980f2a8b.webp">
   </div>
 </section>
 

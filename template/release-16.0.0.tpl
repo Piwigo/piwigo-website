@@ -29,7 +29,7 @@
 <section class="container-fluid mb-5 banner">
   <div class="row text-center">
     <img class="piwigo-realease-banner px-0"
-      src="https://sandbox.piwigo.com/uploads/4/y/1/4y1zzhnrnw//2025/09/02/20250902113553-22ad2a8c.png">
+      src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222135324-b504adff.webp">
   </div>
 </section>
 

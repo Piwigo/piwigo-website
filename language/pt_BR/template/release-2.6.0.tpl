@@ -105,7 +105,7 @@
 
 <h3 id="mail_themes">Novos temas de e-mail</h3>
 
-<img src="https://piwigo.org/forum/uploads/147756/piwigo-2.6-email-template.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-9c0e5355.png" class="screenshot">
 
 <p>E-mails enviados pelo Piwigo podem usar o tema claro (como acima) ou o tema escuro. O tema de e-mail é independente da galeria de temas.</p>
 
@@ -113,7 +113,7 @@
 
 <h3 id="stats_geo">Geolocalização de visitantes</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-map-history.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-1038531c.png" class="screenshot">
 
 <p>Com base em seu endereço IP, o Piwigo encontra a localização geográfica do visitante na página [Administração> Ferramentas> História> Pesquisa] com um mapa do Google como opcional.</p>
 
@@ -153,7 +153,7 @@
 
 <h3 id="number_tags">Número de tags e comentários</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-menu-tags-comments.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-ff03ac13.png" class="screenshot">
 
 <p>O número de tags e comentários agora aparece na barra de menus.</p>
 
@@ -162,7 +162,7 @@
 
 <h3 id="comment_manager">Gerenciador de comentários</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-comment-manager.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-0575e78f.png" class="screenshot">
 
 <p>O novo gerenciador de comentários dos usuários permite que você gerencie todos os comentários, incluindo os validados.</p>
 
@@ -176,7 +176,7 @@
 
 <h3 id="edit_album">Edição de álbuns melhorado</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-album-edit-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-3f2c4fc7.png" class="screenshot">
 
 <p>Adicionado link para <em>"editar este álbum"</em> dentro do gerenciamento de sub-álbuns.</p>
 

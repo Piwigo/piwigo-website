@@ -105,7 +105,7 @@
 
 <h3 id="mail_themes">Nye mailtemaer</h3>
 
-<img src="https://piwigo.org/forum/uploads/147756/piwigo-2.6-email-template.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-9c0e5355.png" class="screenshot">
 
 <p>Mails sendt af Piwigo kan enten anvende et lyst tema (som oven for) eller et mørkt tema. Mailtemaet er ikke længere afhængigt af galleritemaet.</p>
 
@@ -113,7 +113,7 @@
 
 <h3 id="stats_geo">Geoplacering af besøgende</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-map-history.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-1038531c.png" class="screenshot">
 
 <p>Baseret på de besøgendes IP-adresser, kan man finde den geografiske placering på siden [Administration > Værktøjer > Historik > Søg] med et valgfrit Google-kort.</p>
 
@@ -153,7 +153,7 @@
 
 <h3 id="number_tags">Antal tags og kommentarer</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-menu-tags-comments.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-ff03ac13.png" class="screenshot">
 
 <p>Antallet af tags og kommentarer vises nu i menubjælken.</p>
 
@@ -162,7 +162,7 @@
 
 <h3 id="comment_manager">Håndtering af kommentarer</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-comment-manager.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-0575e78f.png" class="screenshot">
 
 <p>Den nye funktion til håndtering af kommentarer gør det muligt håndtere alle kommentarer, herunder godkendte kommentarer.</p>
 
@@ -176,7 +176,7 @@
 
 <h3 id="edit_album">Albumredigering er forbedret</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-album-edit-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-3f2c4fc7.png" class="screenshot">
 
 <p>Der er tilføjet et link til <em>"rediger dette album"</em> når man håndterer underalbummer.</p>
 

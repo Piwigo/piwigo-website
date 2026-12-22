@@ -76,10 +76,10 @@
 
 <p>Il modulo web upload è stato riscritto. Il nuovo modulo di caricamento in Piwigo 2.7 è basato su HTML5 invece di Flash, ciò significa una migliore compatibilità con i moderni web browser, nonché un maggiore affidabilità utilizzando connessioni lente, grazie al caricamento a blocchi. Il Drag & drop faciliterà la selezione delle foto dal vostro file browser!</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-before-selection.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-ec66235f.png" class="screenshot">
 Potete aprire un file browser locale con il pulsante "+ Aggiungi foto", oppure potete fare drag & drop dei file nella area file.
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-transfer-in-progress.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-f2026620.png" class="screenshot">
 Durante il caricamento, verrà generato un avviso se si tenta di lasciare la pagina. Potete annullare il trasferimento in qualsiasi momento.
 
 <p>Funzioni avanzate: ora potete caricare ogni tipo di file. Nella vostra configurazione locale, impostare conf['upload_form_all_types'] = true; e Piwigo vi permetterà di caricare qualsiasi file corrispondente $conf['file_ext']. Se attivate un plugin tipo VideoJS, sarete in grado di caricare video. Piwigo genererà automaticamente un'immagine rappresentativa per video e file PDF.</p>
@@ -90,22 +90,22 @@ Durante il caricamento, verrà generato un avviso se si tenta di lasciare la pag
 
 <p>Il nuovo plugin "Fai un tour" è una guida dal vivo dentro al vostro Piwigo. Attivarlo e seguire i passaggi! Ci sono attualmente 3 tour disponibili: "primo contatto", "privacy" e "nuove funzionalità in 2.7". Altri verranno!</p>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-take-a-tour.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-36702be8.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ torna alla panoramica</a></div>
 
 <h3 id="batch_manager">Batch Manager</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-batch-manager-search-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-d302835f.png" class="screenshot">
 <p>Un filtro di ricerca è stato aggiunto al batch manager. Esso viene fornito con una potente sintassi per la ricerca di foto su data, tag, dimensione, nome del file e anche le opzioni di ricerca come esatta corrispondenza, AND/OR, raggruppamento, esclusione. Un aiuto dettagliato è disponibile, basta cliccare su (?). La stessa sintassi potente si applica al campo di ricerca rapida sul menu lato pubblico.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-duplicates-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-e13155f9.png" class="screenshot">
 <p>Nel Batch Manager, trovare duplicati non solo sui nomi di file, ma anche sulla data, l'ora, la larghezza e l'altezza</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-filter-filesize.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9d271af.png" class="screenshot">
 <p>Sempre in Batch Manager, cercate le vostre foto con il nuovo filtro sulla dimensione del file.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-empty-caddie.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-7a130fc9.png" class="screenshot">
 <p>Facile action link per svuotare il vostro cestino con un solo click.</p>
 
 <div class="back_overview"><a href="#overview">↑ torna alla panoramica</a></div>
@@ -114,7 +114,7 @@ Durante il caricamento, verrà generato un avviso se si tenta di lasciare la pag
 
 <h3 id="search_form">Form Ricerca</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-search-form.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f41407c.png" class="screenshot">
 <p>La pagina di ricerca è stata rielaborata: possibilità di selezionare le proprietà in cui si applica la ricerca di parola, l'elenco degli autori trovato nel database, il completamento automatico lista di tag, il completamento automatico lista di album ...</p>
 
 <div class="back_overview"><a href="#overview">↑ torna alla panoramica</a></div>
@@ -123,10 +123,10 @@ Durante il caricamento, verrà generato un avviso se si tenta di lasciare la pag
 
 <h3 id="photo_edit">Modifica Foto</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-change-time.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-5407e579.png" class="screenshot">
 <p>Potete adesso modificare l'ora e la data sulle foto.</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-edit-photo-zoom.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f287cf4.png" class="screenshot">
 <p>Quando si modifica una foto, potete cliccare sulla sua miniatura per aprire una dimensione più grande, senza lasciare la pagina.</p>
 
 <div class="back_overview"><a href="#overview">↑ torna alla panoramica</a></div>
@@ -135,7 +135,7 @@ Durante il caricamento, verrà generato un avviso se si tenta di lasciare la pag
 
 <h3 id="user_comments">Commenti Utenti</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-user-comments-website.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-d4a05bda.png" class="screenshot">
 <p>Potete disattivare il campo website nei commenti utente.</p>
 
 <div class="back_overview"><a href="#overview">↑ torna alla panoramica</a></div>
@@ -144,7 +144,7 @@ Durante il caricamento, verrà generato un avviso se si tenta di lasciare la pag
 
 <h3 id="album_sort_dates">Ordinare Album per Data</h3>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-albums-sort-by-date.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-ff8d24d8.png" class="screenshot">
 <p>Ora è possibile ordinare i vostri album in base alla data di creazione foto o data inserimento.</p>
 
 <div class="back_overview"><a href="#overview">↑ torna alla panoramica</a></div>
@@ -153,7 +153,7 @@ Durante il caricamento, verrà generato un avviso se si tenta di lasciare la pag
 
 <h3 id="filter_plugins">Filtri plugins</h3>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-plugin-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9457b58.png" class="screenshot">
 <p>Nuovo filtro per trovare i vostri plugin facilmente prima di installali. Con più di 150 plugin compatibili con Piwigo 2.6, è più che utile!</p>
 
 <div class="back_overview"><a href="#overview">↑ torna alla panoramica</a></div>

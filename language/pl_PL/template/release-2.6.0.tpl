@@ -105,7 +105,7 @@
 
 <h3 id="mail_themes">Nowe motywy pocztowe</h3>
 
-<img src="https://piwigo.org/forum/uploads/147756/piwigo-2.6-email-template.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-9c0e5355.png" class="screenshot">
 
 <p>E-maile wysyłane z Piwigo od teraz mogą wykorzystywać jeden z dwóch motywów, przejrzysty (jak powyżej) lub ciemny. Motyw wiadomości nie zależy już od motywu galerii.</p>
 
@@ -113,7 +113,7 @@
 
 <h3 id="stats_geo">Geolokalizacja odwiedzających</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-map-history.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-1038531c.png" class="screenshot">
 
 <p>Geolokalizacja wykorzystująca adres IP odwiedzających jest dostępna na stronie [Administracja > Narzędzia > Historia > Wyszukaj] z opcjonalnym wykorzystaniem map Google.</p>
 
@@ -153,7 +153,7 @@
 
 <h3 id="number_tags">Zliczanie tagów i komentarzy</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-menu-tags-comments.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-ff03ac13.png" class="screenshot">
 
 <p>W menu jest teraz wyświetlana także liczba tagów i komentarzy.</p>
 
@@ -162,7 +162,7 @@
 
 <h3 id="comment_manager">Menadżer komentarzy</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-comment-manager.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-0575e78f.png" class="screenshot">
 
 <p>Nowy Menadżer komentarzy umożliwia zarządzanie wszystkimi komentarzami, także zatwierdzonymi.</p>
 
@@ -176,7 +176,7 @@
 
 <h3 id="edit_album">Poprawiona edycja albumów</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-album-edit-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-3f2c4fc7.png" class="screenshot">
 
 <p>Dodano odnośnik <em>"edytuj ten album"</em> podczas zarządzania albumami podrzędnymi.</p>
 

@@ -105,7 +105,7 @@
 
 <h3 id="mail_themes">Neue Mail Layout's</h3>
 
-<img src="https://piwigo.org/forum/uploads/147756/piwigo-2.6-email-template.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-9c0e5355.png" class="screenshot">
 
 <p>Emails durch Piwigo versendet können auf ein helles Layout (wie oben) oder ein dunkles Layout zurückgreifen. Das Email Layout ist nunmehr nicht mehr vom Galerielayout abhängig.</p>
 
@@ -113,7 +113,7 @@
 
 <h3 id="stats_geo">Besucher nach Regionen</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-map-history.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-1038531c.png" class="screenshot">
 
 <p>Basierend auf den IP Adressen der Besucher kann nun die Region der Besucher dargestellt werden. Über [Administration > Tools > History > Search] optional auch mit einer Google Map.</p>
 
@@ -153,7 +153,7 @@
 
 <h3 id="number_tags">Anzahl von Schlagwörtern und Kommentaren</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-menu-tags-comments.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-ff03ac13.png" class="screenshot">
 
 <p>Die Anzahl von Schlagwörtern und Kommentaren lässt sich nun im Menü einblenden.</p>
 
@@ -162,7 +162,7 @@
 
 <h3 id="comment_manager">Kommentarverwaltung</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-comment-manager.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-0575e78f.png" class="screenshot">
 
 <p>Die neue Kommentarverwaltung lässt das bearbeiten und verwalten aller Kommentare zu.</p>
 
@@ -176,7 +176,7 @@
 
 <h3 id="edit_album">Verbessertes bearbeiten von Alben</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-album-edit-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-3f2c4fc7.png" class="screenshot">
 
 <p>Link <em>"dieses Album bearbeiten"</em> in der Alben-Verwaltung hinzugefügt.</p>
 

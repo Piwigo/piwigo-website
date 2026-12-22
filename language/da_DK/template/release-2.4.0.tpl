@@ -95,7 +95,7 @@
 
 <p>Hvert billede bliver nu automatisk oprettet i ni mindre størrelser: firkant, miniaturebillede, XXS-meget lille, XS-ekstra lille, S-lille, M-mellem, L-stor, XL-ekstra stor, XXL-kæmpestor. Størrelserne oprettes efter behov.  Hvis ingen eksempelvis vælger XXL-billedstørrelsen, bliver det aldrig oprettet. Du kan slå størrelser fra eller ændre på standarddimensionerne.</p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-multiple-size-configuration-screen.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-580a90ba.png" class="screenshot">
 
 <p>I galleriet kan besøgende vælge hvilke størrelser de ønsker at få vist, og valget huskes under hele besøget.</p>
 
@@ -121,7 +121,7 @@
 <iframe width="720" height="405" src="http://www.youtube.com/embed/hxA_HUesoOU?rel=0" frameborder="0" allowfullscreen></iframe>
 </p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-watermark-configuration-screen.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-fa7a7e03.png" class="screenshot">
 
 <p>Du kan importere dit eget vandmærke som PNG-fil. Vi anbefaler en gennemsigtig baggrund. Vandmærkeopsætningssiden giver mulighed for at vælge placering og gennemsigtighed af vandmærket på dine billeder. Piwigo vil genindlæse automatisk billederne, for at vise vandmærket.</p>
 
@@ -131,15 +131,15 @@
 
 <h3 id="elegant">"Elegant" - nyt standardtema</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-default-theme-elegant-albums.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-4ed5dbc2.jpg" class="screenshot">
 
 <p>Nyt standard tema <em>"Elegant"</em>: grå farver, enklere design, færre rammer.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-default-theme-elegant-album-thumbnails.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-df91d21e.jpg" class="screenshot">
 
 <p>Med et enkelt klik kan du vise eller skjule menuen som skydepanel.</p>
 
-<img src="https://piwigo.org/forum/uploads/128846/piwigo-2.4-photo-properties-on-gallery.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-3613a33a.jpg" class="screenshot">
 
 <p>Skydepanelet findes også på billedsiden ved billedoplysningerne og brugerkommentarerne.</p>
 
@@ -151,7 +151,7 @@
 
 <h3 id="applications">Tilføj billed-"program"-side</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-add-photos-applications.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-eac56739.png" class="screenshot">
 
 <p><em>Siden "Piwigo-overførsel"</em> er udskiftet med en mere generel <em>"program"</em>-side.  Overførselsprogrammet indeholder pLoader, Piwigo Mobile til OS/Android, iPhoto, Aperture, Lightroom, Shotwell, digiKam og ReGalAndroid.</p>
 
@@ -163,19 +163,19 @@
 <iframe width="720" height="405" src="http://www.youtube.com/embed/laSD8JCn6gI?rel=0" frameborder="0" allowfullscreen></iframe>
 </p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-hidden-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-07333816.png" class="screenshot">
 
 <p>Lader man musemarkør svæve over et album på listen, vises tilpasningsgenveje for albummet.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-save-manual-order.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-acf19e48.png" class="screenshot">
 
 <p>Når man manuelt har flyttet et album med træk og slip, vil knappen <em>"gem manuel tilpasning"</em> dukke op.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-create-album.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-724f740a.png" class="screenshot">
 
 <p>Et klik på <em>"opret et nyt album"</em> viser albumoprettelsesformularen.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-automatic-sort.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-996983d1.png" class="screenshot">
 
 <p>Et klik på <em>"tilføj automatisk sorteringsrækkefølge"</em> viser sorteringsformularen.</p>
 
@@ -183,7 +183,7 @@
 
 <p>Administrationssiden til et album er blevet omdesignet, for at gøre den mere brugervenlig. Egenskaber så som <em>billedsorteringsrækkefølge</em> og <em>tilladelser</em> er flyttet til deres egne faneblade.</p>
 
-<img src="https://piwigo.org/forum/uploads/128846/piwigo-2.4-album-permissions.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-6ad0addb.png" class="screenshot">
 
 <p>Den offentlige/private status for albummer er flyttet hertil fra albumegenskabssiden.  <em>"Grupper og bruger"</em>-området indeholder en automatisk udfyldelsesfunktion.</p>
 
@@ -193,11 +193,11 @@
 
 <p>På hvert miniaturebillede kan man klikke på de nye <em>zoom</em>- og <em>rediger</em>-genveje. <em>Zoom</em>-genvejen åbner M-billedstørrelse i en lyskasse. <em>Rediger</em>-genvejen åbner billedadministrationssiden, hvor man kan ændre på alle billedets egenskaber.</p>
 
-<img src="https://piwigo.org/forum/uploads/126782/piwigo-2.40beta1-batch-manager-zoom-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-8b5db567.png" class="screenshot">
 
 <p>Funktionen <em>Flyt til album</em> er tilføjet. Brug den i stedet for <em>tilknyt til album</em> og <em>adskil fra album</em>. Som det fremgår af skærmbilledet neden for, kan man oprette et nyt album "i samme ombæring".</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-batch-manager-move-photos.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-a6b9b9bf.png" class="screenshot">
 
 <p><em>Privatlivsniveaufilteret</em> er blevet forbedret med en afkrydsningsboks, som tillader at billeder med lavt privatlivsniveau vises sammen med dem, der har et valgt privatlivsniveau.</p>
 
@@ -219,7 +219,7 @@
 
 <h3 id="photo_admin">Billedadministrationssiden - omdesignet</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-photo-administration-screen-redesign.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-f3253054.png" class="screenshot">
 
 <p>Administrationssiden for hvert billede har fået et nyt design: en mere simpel formular på en enkelt side.  Tekstgenveje har erstattet ikoner og detaljeret oplysninger om billedet er blevet tilføjet (billednummer, antal besøg, billedstørrelse, mv.).</p>
 
@@ -227,7 +227,7 @@
 
 <h3 id="username">Ændring af brugernavne</h3>
 
-<img src="https://piwigo.org/forum/uploads/127519/piwigo-2.4.0beta2-change-username.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-6ecd91bf.png" class="screenshot">
 
 <p>I brugerprofilen kan administratorerne ændre enhver brugers brugernavn. Brugeren bliver automatisk orienteret pr. e-mail.</p>
 
@@ -235,7 +235,7 @@
 
 <h3 id="notification">Brugerregistrering og e-mailnotifikation</h3>
 
-<img src="https://piwigo.org/forum/uploads/127519/piwigo-2.4.0beta2-send-user-connection-settings-by-email.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-0f1614d8.png" class="screenshot">
 
 <p>Når en ny bruger registrerer sig eller en administrator tilføjer en ny bruger, kan den nye bruger automatisk blive underrettet pr. e-mail med oplysning om webadressen til dit galleri, brugernavnet og adgangskoden.</p>
 
@@ -243,7 +243,7 @@
 
 <h3 id="admin_menubar">Administrationsmenulinje - omdesignet</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-new-administration-menubar.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-4e31cfd8.png" class="screenshot">
 
 <p>Administrationsmenulinjen er blevet redesignet til at indeholde ikoner og reducere det hvide område.</p>
 
@@ -251,7 +251,7 @@
 
 <h3 id="sort_comments">Sortering af brugerkommentarer</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-comments-sort-order.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-b76579b2.png" class="screenshot">
 
 <p>Man kan definere sorteringsrækkefølgen for brugerkommentarer, de ældste først eller de seneste først. I galleriet kan de besøgende også skifte mellem de to muligheder blot ved et enkelt klik.</p>
 
@@ -265,13 +265,13 @@
 
 <p><em>Interessecentrummet</em> er det vigtigste område i et fotografi. Ved beskårne fotostørrelser, så som <em>"Kvadratisk"</em>, gør Piwigo sit bedste for at medtage fotografiet interessecentrum. Som standard er interessecentrummet placeret i midten af fotografiet. Man kan trække og udvide området placering og størrelse.</p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-center-of-interest.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-15ca2d3f.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ tilbage til oversigt</a></div>
 
 <h3 id="sort_options">Sorteringsrækkefølgevalgmuligheder - omdesignet</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-new-sort-orders-labels.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-cb2f1de8.png" class="screenshot">
 
 <p>Vi har tilføjet nye soteringsvalgmuligheder så som <em>sorter efter fototitel</em> (i stedet for bare efter filnavn) samt gjort teksterne vedrørende sorteringsrækkefølge mere sigende. Indstillingerne er tilgængelige i administrationspanelet samt på gallerisideen.</p>
 

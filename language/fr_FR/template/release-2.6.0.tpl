@@ -105,7 +105,7 @@
 
 <h3 id="mail_themes">Nouveaux thèmes d'email</h3>
 
-<img src="https://piwigo.org/forum/uploads/147756/piwigo-2.6-email-template.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-9c0e5355.png" class="screenshot">
 
 <p>Les emails envoyés par Piwigo peuvent utiliser soit le thème clair (comme ci-dessus) soit le thème foncé. Le thème d'email devient indépendant du thème de la galerie.</p>
 
@@ -113,7 +113,7 @@
 
 <h3 id="stats_geo">Geolocalisation des visiteurs</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-map-history.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-1038531c.png" class="screenshot">
 
 <p>Grâce à leur adresse IP, géolocalisez vos visiteurs sur la page [Administration > Outils > Historique > Recherche] avec une carte Google map (optionnelle).</p>
 
@@ -153,7 +153,7 @@
 
 <h3 id="number_tags">Nombre de tags et de commentaires</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-menu-tags-comments.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-ff03ac13.png" class="screenshot">
 
 <p>Le nombre de tags et de commentaires et affiché dans la barre de menu de la galerie.</p>
 
@@ -162,7 +162,7 @@
 
 <h3 id="comment_manager">Gestionnaire de commentaires</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-comment-manager.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-0575e78f.png" class="screenshot">
 
 <p>Le nouveau gestionnaire de commentaires utilisateur vous permet de gérer tous les commentaires, même ceux déjà validés.</p>
 
@@ -176,7 +176,7 @@
 
 <h3 id="edit_album">Editeur d'album amélioré</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-album-edit-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-3f2c4fc7.png" class="screenshot">
 
 <p>Nouveau lien <em>"éditer cet album"</em> lorsque vous gérez les sous-albums.</p>
 

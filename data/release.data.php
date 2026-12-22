@@ -172,7 +172,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image'=>'https://sandbox.piwigo.com/uploads/4/y/1/4y1zzhnrnw//2025/09/02/20250902113553-22ad2a8c.png'
+    'changelogs_image'=>'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222135324-b504adff-me.webp'
   ),
 
   '15.7.0' => array(
@@ -362,7 +362,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image'=>'https://sandbox.piwigo.com/i?/uploads/4/y/1/4y1zzhnrnw//2024/08/06/20240806170055-cbb1f206-la.png'
+    'changelogs_image'=>'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222135324-0c73e542-me.webp'
   ),
 
   '14.5.0' => array(
@@ -505,7 +505,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image'=>'https://sandbox.piwigo.com/i.php?/uploads/4/y/1/4y1zzhnrnw//2023/10/17/20231017101035-7fe4bcb7-la.png'
+    'changelogs_image'=>'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222135324-f64b25e8-me.webp'
   ),
 
   '13.8.0' => array(
@@ -710,7 +710,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image'=>'https://sandbox.piwigo.com/i.php?/uploads/4/y/1/4y1zzhnrnw//2022/08/02/20220802091013-ead3d91c-la.jpg'
+    'changelogs_image'=>'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222135323-3015476b-me.webp'
   ),
 
   '12.3.0' => array(
@@ -1008,7 +1008,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image' => 'https://piwigo.org/screenshots/github-screenshot-2.10.jpg'
+    'changelogs_image' => 'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222175644-5b6730da-me.webp'
   ),
 
   '2.9.5' => array(
@@ -1158,7 +1158,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image' => 'https://piwigo.org/screenshots/piwigo-2.9-admin-redesign.png'
+    'changelogs_image' => 'https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222175644-13fe3b62.webp'
   ),
 
   '2.8.6' => array(
@@ -1353,7 +1353,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image' => 'https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-before-selection.png'
+    'changelogs_image' => 'https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-ec66235f.png'
   ),
 
   '2.6.5' => array(
@@ -1432,7 +1432,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image' => 'https://piwigo.org/screenshots/piwigo-2.6-mobile-new-features.png'
+    'changelogs_image' => 'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222175644-1e359c72-me.webp'
   ),
 
   '2.5.6' => array(
@@ -1524,7 +1524,7 @@ $porg_releases = array(
       'new' => array('gl_ES', 'lt_LT', 'ta_IN', 'zh_HK'),
       'updated' => array(),
     ),
-    'changelogs_image' => 'https://piwigo.org/forum/uploads/137271/piwigo-2.5-batch-manager-filter-on-dimensions-slider.png'
+    'changelogs_image' => 'https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-caa3cde7.png'
   ),
 
   '2.4.7' => array(
@@ -1629,7 +1629,7 @@ $porg_releases = array(
       'new' => array('eo_EO', 'fi_FI', 'km_KH'),
       'updated' => array(),
     ),
-    'changelogs_image' => 'https://piwigo.org/forum/uploads/129585/piwigo-2.4-multiple-size-configuration-screen.png'
+    'changelogs_image' => 'https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222175644-739d8228.webp'
   ),
 
   '2.3.5' => array(
@@ -1708,7 +1708,7 @@ $porg_releases = array(
       'new' => array('af_ZA', 'bg_BG', 'et_EE', 'el_GR', 'ko_KR', 'th_TH'),
       'updated' => array(),
     ),
-    'changelogs_image' => 'https://piwigo.org/forum/uploads/124400/piwigo-230RC1-upload-form.png'
+    'changelogs_image' => 'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222175643-88be55fb-me.webp'
   ),
 
   '2.2.5' => array(
@@ -1787,7 +1787,7 @@ $porg_releases = array(
       'new' => array(),
       'updated' => array(),
     ),
-    'changelogs_image' => 'https://piwigo.org/screenshots/piwigo-2.2-batch_manager_step2.png'
+    'changelogs_image' => 'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222175643-9c9a2ac8-me.webp'
   ),
 
   '2.1.6' => array(

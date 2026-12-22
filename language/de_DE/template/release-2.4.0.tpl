@@ -93,7 +93,7 @@
 
 <p>Von jedem Foto werden nun automatisch 9 kleinere Versionen erstellt: Quadrat, Vorschaubild, XXS-winzig, XS-sehr klein, S-klein, M-mittel, L-groß, XL-sehr groß, XXL-riesig. Die kleineren Bilder werden nur bei Bedarf erzeugt. Zum Beispiel: Wenn niemand ein XXL Foto aufruft, wird es auch nie erstellt. Du kannst dieses Feature deaktivieren und natürlich auch die einzelnen Größen anpassen.</p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-multiple-size-configuration-screen.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-580a90ba.png" class="screenshot">
 
 <p>Ein Besucher der Galerie kann seine bevorzugte Bildgöße auswählen. Diese Einstellung wird für die Dauer seines Besuchs beibehalten.</p>
 
@@ -119,7 +119,7 @@
 <iframe width="720" height="405" src="http://www.youtube.com/embed/hxA_HUesoOU?rel=0" frameborder="0" allowfullscreen></iframe>
 </p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-watermark-configuration-screen.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-fa7a7e03.png" class="screenshot">
 
 <p>Du kannst dein eigenes Wasserzeichen als PNG Datei importieren, wobei wir einen transparenten Hintergrund empfehlen. Auf der Seite zum Konfigurieren des Wasserzeichens kannst Du Position und Transparenz anpassen. Piwigo aktualisiert Deine Bilder automatisch, damit sie mit dem Wasserzeichen angezeigt werden.</p>
 
@@ -129,15 +129,15 @@
 
 <h3 id="elegant">"Elegant" - das neue Standardlayout</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-default-theme-elegant-albums.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-4ed5dbc2.jpg" class="screenshot">
 
 <p>Neues Standardlayout <em>"Elegant"</em>: Graue Farben, einfaches Design, weniger Ränder.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-default-theme-elegant-album-thumbnails.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-df91d21e.jpg" class="screenshot">
 
 <p>Mit einem einzigen Klick kannst Du du das gleitende Menü ein- und ausblenden.</p>
 
-<img src="https://piwigo.org/forum/uploads/128846/piwigo-2.4-photo-properties-on-gallery.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-3613a33a.jpg" class="screenshot">
 
 <p>Das Gleitfeature wird auch auf der Fotoseite zum Anzeigen von Bildparametern und Benutzerkommentaren angewendet.</p>
 
@@ -149,7 +149,7 @@
 
 <h3 id="applications">Foto hinzufügen - "Applikationsseite"</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-add-photos-applications.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-eac56739.png" class="screenshot">
 
 <p>Der <em>"Piwigo Uploader"</em> wurde durch eine generischere <em>"Applikations"</em>-seite ersetzt.  Uploadapplikationen umfassen pLoader, Piwigo Mobile für iOS/Android, iPhoto, Aperture, Lightroom, Shotwell, digiKam und ReGalAndroid.</p>
 
@@ -161,19 +161,19 @@
 <iframe width="720" height="405" src="http://www.youtube.com/embed/laSD8JCn6gI?rel=0" frameborder="0" allowfullscreen></iframe>
 </p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-hidden-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-07333816.png" class="screenshot">
 
 <p>Lass die Maus über ein Album in der Liste schweben, um Verwaltungslinks für dieses Album anzuzeigen.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-save-manual-order.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-acf19e48.png" class="screenshot">
 
 <p>Wenn Du ein Album manuell mit Drag & Drop verschoben hast, wird der <em>"Manuelle Reihenfolge speichern"</em> Button angezeigt.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-create-album.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-724f740a.png" class="screenshot">
 
 <p>Ein Klick auf <em>"Neues Album erstellen"</em> ruft das Albenerstellungsformular auf.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-automatic-sort.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-996983d1.png" class="screenshot">
 
 <p>Ein Klick auf <em>"Automatische Sortierung anwenden"</em> zeigt diese Sortiermethode an.</p>
 
@@ -181,7 +181,7 @@
 
 <p>Die Administrationsseite eines Albums wurde neu designt und bietet jetzt ein einfacheres Interface. Eigenschaften wie <em>Sortierreihenfolge der Fotos</em> oder <em>Berechtigungen</em> wurden auf einzelne Tabs aufgeteilt.</p>
 
-<img src="https://piwigo.org/forum/uploads/128846/piwigo-2.4-album-permissions.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-6ad0addb.png" class="screenshot">
 
 <p>Der Öffentlich/Privat Status eines Albums wurde von den Albeneigenschaften hierher verschoben. Der <em>"Gruppen und Benutzer"</em> Bereich bietet jetzt eine automatische Vervollständigung.</p>
 
@@ -191,11 +191,11 @@
 
 <p>Bei jedem Vorschaubild kannst du jetzt auf die <em>Zoom</em> und <em>Editieren</em> Links klicken. Der <em>Zoom</em> Link öffnet das Bild in der mittleren Größe in einer Lightbox. Der <em>Editieren</em> Link öffnet die Bildadministrationsseite wo Du alle Optionen des Bildes anpassen kannst.</p>
 
-<img src="https://piwigo.org/forum/uploads/126782/piwigo-2.40beta1-batch-manager-zoom-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-8b5db567.png" class="screenshot">
 
 <p>Eine Aktion <em>Verschiebe ins Album</em> wurde hinzugefügt. Benutze diese Option statt <em>Mit Album verknüpfen</em> + <em>Verknüpfung von Album lösen</em>. Wie Du auf dem unteren Screenshot erkennen kannst, kannst Du jetzt Alben "On the Fly" erstellen.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-batch-manager-move-photos.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-a6b9b9bf.png" class="screenshot">
 
 <p>Der <em>Datenschutzstufenfilter</em> entält jetzt eine Checkbox, die es ermöglicht, Fotos mit niedrigerer Datenschutzstufe mit denen der ausgewählten Datenschutzstufe anzuzeigen.</p>
 
@@ -217,7 +217,7 @@
 
 <h3 id="photo_admin">Bildadministration - neues Design</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-photo-administration-screen-redesign.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-f3253054.png" class="screenshot">
 
 <p>Der Administrationsbereich für jedes Foto erhält ein neues Design: einfacher auf einer einzigen Seite. Icons wurden durch Textlinks ersetzt und detailierte Informationen zum Foto wurden hinzugefügt (Identifikationsnummer, Anzahl der Aufrufe, Größe, etc.).</p>
 
@@ -225,7 +225,7 @@
 
 <h3 id="username">Benutzernamen ändern</h3>
 
-<img src="https://piwigo.org/forum/uploads/127519/piwigo-2.4.0beta2-change-username.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-6ecd91bf.png" class="screenshot">
 
 <p>Administratoren können im Benutzerprofil den Benutzername jedes Benutzers ändern. Der Benutzer wird automatisch per E-mail benachrichtigt.</p>
 
@@ -233,7 +233,7 @@
 
 <h3 id="notification">Benutzerregistrierung und E-mailbenachrichtigungen</h3>
 
-<img src="https://piwigo.org/forum/uploads/127519/piwigo-2.4.0beta2-send-user-connection-settings-by-email.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-0f1614d8.png" class="screenshot">
 
 <p>Wenn sich ein neuer Benutzer registriert oder von einem Administrator angelegt wird, kann ihm Piwigo sofort eine E-mail mit der Web-adresse der Galerie, seinem Benutzernamen und seinem Passwort zusenden.</p>
 
@@ -241,7 +241,7 @@
 
 <h3 id="admin_menubar">Administrationsmenü - neues Design</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-new-administration-menubar.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-4e31cfd8.png" class="screenshot">
 
 <p>Das Administrationsmenü wurde angepasst und enthält jetzt Icons und weniger ungenützte Fläche.</p>
 
@@ -249,7 +249,7 @@
 
 <h3 id="sort_comments">Benutzerkommentare sortieren</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-comments-sort-order.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-b76579b2.png" class="screenshot">
 
 <p>Du kannst eine Sortierreihenfolge für Benutzerkommentare festlegen, Älteste zuerst oder Aktuellste zuerst. Ein Besucher kann in der Galerie mit einem einzigen Klick zwischen beiden Optionen umschalten.</p>
 
@@ -263,13 +263,13 @@
 
 <p>Der <em>Bildschwerpunkt</em> bezeichnet den ausdruckstärksten Bereich eines Fotos. Bei Bildgrößen die Piwigo zurechtschneiden muss (wie zum Beispiel <em>"Quadrat"</em>), bemüht sich Piwigo den Bildschwerpunkt zu erhalten. Standardmäßig wird der Bildschwerpunkt mit der Mitte des Fotos festgelegt. Du kannst die Position und Größe des Bildschwerpunktes selber anpassen.</p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-center-of-interest.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-15ca2d3f.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ Zurück zur Übersicht</a></div>
 
 <h3 id="sort_options">Sortieroptionen - neues Design</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-new-sort-orders-labels.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-cb2f1de8.png" class="screenshot">
 
 <p>Wir haben neue Sortiermethoden wie <em>Sortieren nach Bildtitel</em> (statt nur nach dem Dateinamen) implementiert und die Bezeichner der Sortierreihenfolgen verständlicher formuliert. Diese Einstellungen sind auf der Administrations- und Galerieseite verfügbar.</p>
 

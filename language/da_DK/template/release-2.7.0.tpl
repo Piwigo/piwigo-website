@@ -77,10 +77,10 @@
 
 <p>Webuploadformularen er blevet omskrevet. Den nye uploadformular i Piwigo 2.7 er baseret på HTML5 i stedet for Flash, hvilket medfører bedre kompatibilitet med moderne webbrowsere samt forøget pålidelighed når man anvender en langsom forbindelse, takket være <q>chunked upload</q>. Træk og slip gør udvælgelsen af fotografier meget lettere fra din filbrowser!</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-before-selection.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-ec66235f.png" class="screenshot">
 Du kan åbne en lokal filbrowser med knappen "+ Tilføj fotografier", eller du kan trække og slippe filer ind i filområdet.
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-transfer-in-progress.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-f2026620.png" class="screenshot">
 Under igangværende upload vil der blive vist en advarsel, hvis du forsøger at forlade siden. Du kan altid afbryde overførslen.
 
 <p>Avanceret funktion: nu kan du uploade alle former for filtyper. I din lokale opsætning sættes conf['upload_form_all_types'] = true; hvorved Piwigo giver dig mulighed for at uploade enhver fil, der lever op til $conf['file_ext']. Hvis du aktiverer en plugin så som VideoJS, vil du være i stand til at uploade videoer. Piwigo genererer automatisk et repræsentativt billede for dine videoer og PDF-filer.</p>
@@ -91,22 +91,22 @@ Under igangværende upload vil der blive vist en advarsel, hvis du forsøger at 
 
 <p>Den nye plugin "Take a tour" (Tag på en udflugt) er en levende vejledning til din Piwigo. Aktiver den og følg trinene! I øjeblikket er der tre tilgængelige udflugter: "første kontakte", "privatliv" og "nye funktioner i 2.7". Flere vil følge!</p>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-take-a-tour.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-36702be8.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ tilbage til oversigt</a></div>
 
 <h3 id="batch_manager">Batch Manager</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-batch-manager-search-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-d302835f.png" class="screenshot">
 <p>Et søgefilter er blevet føjet til Batch Manager. Det indeholder en kraftfuld syntaks til søgning efter fotografier ud fra datoer, tags, størrelse, filnavn, samt søgevalgmuligheder så som nøjagtig overensstemmelse, AND/OR, gruppering, fravælgelse. Detaljeret hjælp er tilgængelige, klik blot på (?). Den samme kraftfulde syntaks gælder også det hurtigsøgningsfeltet på den offentlige sidemenu.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-duplicates-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-e13155f9.png" class="screenshot">
 <p>I Batch Manager kan man finde duplikater ikke kun ud fra filnavn, men også ud fra dato og tid samt bredde og højde.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-filter-filesize.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9d271af.png" class="screenshot">
 <p>Også i Batch Manager kan du finde dine fotografier med det nye filstørrelsesfilter.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-empty-caddie.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-7a130fc9.png" class="screenshot">
 <p>Bekvemt handlingslink til at tømme din kurv med bare et enkelt klik.</p>
 
 <div class="back_overview"><a href="#overview">↑ tilbage til oversigt</a></div>
@@ -115,7 +115,7 @@ Under igangværende upload vil der blive vist en advarsel, hvis du forsøger at 
 
 <h3 id="search_form">Søgeformular</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-search-form.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f41407c.png" class="screenshot">
 <p>Søgesiden er blevet omstruktureret: mulighed for at vælge egenskaber, på hvilke ordsøgningen udføres, liste over forfattere fundet i databasen, autofuldførelse liste over tags, autofuldførelse af liste over albummer...</p>
 
 <div class="back_overview"><a href="#overview">↑ tilbage til oversigt</a></div>
@@ -124,10 +124,10 @@ Under igangværende upload vil der blive vist en advarsel, hvis du forsøger at 
 
 <h3 id="photo_edit">Fotoredigering</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-change-time.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-5407e579.png" class="screenshot">
 <p>Du kan nu redigere tidspunktet så vel som datoen på fotografier.</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-edit-photo-zoom.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f287cf4.png" class="screenshot">
 <p>Når du redigerer et fotografi, kan du klikke på dets miniaturebillede for at åbne det i en større udgave, uden at forlade siden.</p>
 
 <div class="back_overview"><a href="#overview">↑ tilbage til oversigt</a></div>
@@ -136,7 +136,7 @@ Under igangværende upload vil der blive vist en advarsel, hvis du forsøger at 
 
 <h3 id="user_comments">Brugerkommentarer</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-user-comments-website.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-d4a05bda.png" class="screenshot">
 <p>Du kan deaktivere hjemmesidefeltet i brugerkommentarerne.</p>
 
 <div class="back_overview"><a href="#overview">↑ tilbage til oversigt</a></div>
@@ -145,7 +145,7 @@ Under igangværende upload vil der blive vist en advarsel, hvis du forsøger at 
 
 <h3 id="album_sort_dates">Sortering af albummer efter dato</h3>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-albums-sort-by-date.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-ff8d24d8.png" class="screenshot">
 <p>Nu kan du sortere dine albummer baseret på fotografiernes optagelsesdato eller uploaddato.</p>
 
 <div class="back_overview"><a href="#overview">↑ tilbage til oversigt</a></div>
@@ -154,7 +154,7 @@ Under igangværende upload vil der blive vist en advarsel, hvis du forsøger at 
 
 <h3 id="filter_plugins">Filterplugins</h3>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-plugin-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9457b58.png" class="screenshot">
 <p>Et nyt filter til let at finde dine plugins før installering. Med flere end 150 plugins, som er kompatible med 2.6, er det en meget stor hjælp!</p>
 
 <div class="back_overview"><a href="#overview">↑ tilbage til oversigt</a></div>

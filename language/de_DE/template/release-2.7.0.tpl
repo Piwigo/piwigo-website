@@ -77,10 +77,10 @@
 
 <p>Das Webbrowser Upload Formular wurde von Grund auf neu geschrieben. Das neue Upload Formular in Piwigo 2.7 basiert auf HTML5 anstelle von Flash, das bedeutet verbesserte Kompatibilität mit modernen Browsern sowie gesteigerte  Zuverlässigkeit beim hochladen insbesondere bei langsamen Internetanbindungen dank "chunked" Uploadverfahren. Die "Dateien hier hin ziehen" Funktion macht es wesentlich einfacher Fotos im Browser hochzuladen!</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-before-selection.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-ec66235f.png" class="screenshot">
 Sie können den lokalen Dateimanager öffnen über die Schaltfläche "+ Fotos hinzufügen" oder per "ziehen & ablegen" Fotos hochladen.
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-transfer-in-progress.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-f2026620.png" class="screenshot">
 Während des Hochladens wird eine Warnung ausgegeben falls sie die Seite verlassen wollen. Der Ladevorgang kann zu jeder Zeit unterbrochen werden. 
 
 <p>Erweiterte Funktion: es kann nun jegliche Art von Datei hochgeladen werden. In der lokalen Konfiguration muss der Parameter conf['upload_form_all_types'] = true; angegeben werden und Piwigo wird jede Datei die über $conf['file_ext'] definiert wurde akzeptieren. Wenn Plugins wie zum Beispiel VideoJS aktiviert werden, können automatisch entsprechende Dateien hier Videos hochgeladen werden. Piwigo wird automatisch repräsentative Vorschaubilder ihrer Videos und PDF Dateien erstellen.</p>
@@ -91,22 +91,22 @@ Während des Hochladens wird eine Warnung ausgegeben falls sie die Seite verlass
 
 <p>Das neue Plugin "Take a tour" ist eine interaktive Tour durch Piwigo. Aktivieren sie es und folgen einfach den Schritten! Zurzeit sind drei Touren vorhanden: "Erster Kontakt", "Privatsphäre" und die "2.7 Tour" die die Neuerungen der Version 2.7.0 zeigt. Weitere Touren werden folgen!</p>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-take-a-tour.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-36702be8.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ zurück zur Übersicht</a></div>
 
 <h3 id="batch_manager">Stapelverarbeitung</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-batch-manager-search-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-d302835f.png" class="screenshot">
 <p>Die Stapelverarbeitung enthält nun ein Suchfilter welches dank einer mächtigen Syntax Fotos nach Datum, Schlagworten, Größe, Dateinamen suchen lässt. Operatoren wie Exakt, UND/ODER, Gruppieren und Exklusionen sind vorhanden. Eine detaillierte Hilfe ist über die Schaltfläche (?) verfügbar. Die gleiche mächtige Suchfunktion steht der Schnellsuche zur Verfügung die auf der öffentlichen Seite zu finden ist.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-duplicates-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-e13155f9.png" class="screenshot">
 <p>In der Stapelverarbeitung lassen sich nun Duplikate nicht nur durch Dateinamen sondern auch über Datum & Zeit sowie Höhe und Breite auffinden.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-filter-filesize.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9d271af.png" class="screenshot">
 <p>Auch in der Stapelverarbeitung lassen sich Fotos mit den neuen Dateigröße-Filtern finden.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-empty-caddie.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-7a130fc9.png" class="screenshot">
 <p>Eine einfache Aktion zum Leeren des Sammelkorb mit nur einem Klick ist nun vorhanden.</p>
 
 <div class="back_overview"><a href="#overview">↑ zurück zur Übersicht</a></div>
@@ -115,7 +115,7 @@ Während des Hochladens wird eine Warnung ausgegeben falls sie die Seite verlass
 
 <h3 id="search_form">Suche Formular</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-search-form.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f41407c.png" class="screenshot">
 <p>Die Suchen-Seite wurde überarbeitet, unter anderem gibt es folgende Neuerungen: Eigenschaften wählen wie schon zuvor bei der Wortsuche, Liste der Autoren in der Datenbank, Autovervollständigen von Schlagworten und Alben-Titeln...</p>
 
 <div class="back_overview"><a href="#overview">↑ zurück zur Übersicht</a></div>
@@ -124,10 +124,10 @@ Während des Hochladens wird eine Warnung ausgegeben falls sie die Seite verlass
 
 <h3 id="photo_edit">Foto bearbeiten</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-change-time.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-5407e579.png" class="screenshot">
 <p>Zeit und Datum von Fotos lassen sich anpassen.</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-edit-photo-zoom.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f287cf4.png" class="screenshot">
 <p>Während der Bearbeitung öffnet ein Klick auf das Vorschaubild eine größere Version des Bildes ohne die Seite verlassen zu müssen.</p>
 
 <div class="back_overview"><a href="#overview">↑ zurück zur Übersicht</a></div>
@@ -136,7 +136,7 @@ Während des Hochladens wird eine Warnung ausgegeben falls sie die Seite verlass
 
 <h3 id="user_comments">Benutzerkommentare</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-user-comments-website.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-d4a05bda.png" class="screenshot">
 <p>Bei den Benutzerkommentaren lässt sich abstellen ob ein Benutzer einen Link posten darf.</p>
 
 <div class="back_overview"><a href="#overview">↑ zurück zur Übersicht</a></div>
@@ -145,7 +145,7 @@ Während des Hochladens wird eine Warnung ausgegeben falls sie die Seite verlass
 
 <h3 id="album_sort_dates">Sortiere Alben nach Datum</h3>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-albums-sort-by-date.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-ff8d24d8.png" class="screenshot">
 <p>Alben lassen sich nun nach Aufnahmedatum und Veröffentlichungsdatum sortieren.</p>
 
 <div class="back_overview"><a href="#overview">↑ zurück zur Übersicht</a></div>
@@ -154,7 +154,7 @@ Während des Hochladens wird eine Warnung ausgegeben falls sie die Seite verlass
 
 <h3 id="filter_plugins">Filter Plugins</h3>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-plugin-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9457b58.png" class="screenshot">
 <p>Neuer Filter um Plugins vor der Installation finden zu können. Piwigo 2.6 hatte bereits 150+ kompatible Plugins, dieser neue Filter wird mehr als Hilfreich sein!</p>
 
 <div class="back_overview"><a href="#overview">↑ zurück zur Übersicht</a></div>

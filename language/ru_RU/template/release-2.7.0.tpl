@@ -77,10 +77,10 @@
 
 <p>Форма веб-загрузки была полностью переписана. Новая форма загрузки в Piwigo 2.7 основана на HTML5 вместо технологии Flash; это означает лучшую совместимость с современными веб-браузерами, а также повышенную надежность при использовании медленных соединений, благодаря фрагментированности загрузок. Применение Drag & drop сделает намного легче выбор изображений.</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-before-selection.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-ec66235f.png" class="screenshot">
 Вы можете выбрать локальные файлы браузером и нажать кнопку "+ Add Photos", или просто взять их мышкой и перетащить в "зону загрузки".
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-transfer-in-progress.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-f2026620.png" class="screenshot">
 Во время загрузки Вы видите степень закачки файла и очередь из оставшихся. Вы можете прервать загрузку в любое время.
 
 <p>Расширенные возможности: теперь Вы можете загружать файлы любого типа. В своей локальной конфигурации установите conf['upload_form_all_types'] = true и Piwigo позволит загружать файлы всех типов, указанных в $conf['file_ext']. Если Вы активировали плагин для видео (например, VideoJS), то Вы сможете загружать и видеофайлы. Piwigo будет автоматически генерировать миниатюры-иконки для Ваших видео- и pdf-файлов.</p>
@@ -91,22 +91,22 @@
 
 <p>Новый плагин "Take a tour" - это живой гид по Вашему Piwigo. Активируйте его и следуйте шаг за шагом! Доступны ужЕ 3 тура: "Первая встреча", "Конфиденциальность" и "Новые возможности в версии 2.7". Будут и новые части!</p>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-take-a-tour.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-36702be8.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
 
 <h3 id="batch_manager">Пакетный менеджер</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-batch-manager-search-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-d302835f.png" class="screenshot">
 <p>В пакетный менеджер добавлен поисковый фильтр. Он выполнен с мощным синтаксисом для поиска изображения по датам, тэгам, размерами и имени файла, а также добавлены логические функции, такие как - точное соответствие, и/или, включая, исключая. Если хотите что-то уточнить, то просто кликните по знаку вопроса -> (?). Те же усиленные возможности поиска применяются и в строке быстрого поиска (боковое меню на главной странице).</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-duplicates-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-e13155f9.png" class="screenshot">
 <p>Теперь в пакетном менеджере Вы сможете искать дубликаты изображений не только по имени файла, но и по дате и времени, а также по ширине и высоте изображений.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-filter-filesize.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9d271af.png" class="screenshot">
 <p>А еще в пакетном менеджере можно искать изображение с новым фильтром по размеру файла.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-empty-caddie.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-7a130fc9.png" class="screenshot">
 <p>Легко, в один клик, Вы сможете очистить Вашу корзинку.</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -115,7 +115,7 @@
 
 <h3 id="search_form">Форма поиска</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-search-form.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f41407c.png" class="screenshot">
 <p>Страница поиска была переработана: появилась возможность выбора категории, к которой относится искомое слово; список авторов, найденных в базе данных; автозавершение списка тэгов; автозавершение списка альбомов...</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -124,10 +124,10 @@
 
 <h3 id="photo_edit">Редактирование изображения</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-change-time.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-5407e579.png" class="screenshot">
 <p>Теперь Вы можете исправлять время и дату для изображений.</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-edit-photo-zoom.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f287cf4.png" class="screenshot">
 <p>При редактировании изображений Вы можете кликнуть по его миниатюре и увидеть крупное изображение, не уходя с текущей страницы.</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -136,7 +136,7 @@
 
 <h3 id="user_comments">Комментарии пользователей</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-user-comments-website.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-d4a05bda.png" class="screenshot">
 <p>Вы можете отключить возможность заполнения поля "Личный сайт" комментирующими пользователями.</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -145,7 +145,7 @@
 
 <h3 id="album_sort_dates">Сортировка альбомов по дате</h3>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-albums-sort-by-date.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-ff8d24d8.png" class="screenshot">
 <p>Теперь Вы можете сортировать альбомы, основываясь на дате создания изображений или на дате их размещения в галерее.</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -154,7 +154,7 @@
 
 <h3 id="filter_plugins">Фильтр плагинов</h3>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-plugin-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9457b58.png" class="screenshot">
 <p>Новый фильтр для облегченного поиска плагинов перед их установкой. Свыше 150 плагинов совместимы с  Piwigo 2.6. Это более, чем полезно!</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>

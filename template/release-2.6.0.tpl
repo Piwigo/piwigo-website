@@ -105,7 +105,7 @@
 
 <h3 id="mail_themes">New mail themes</h3>
 
-<img src="https://piwigo.org/forum/uploads/147756/piwigo-2.6-email-template.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-9c0e5355.png" class="screenshot">
 
 <p>Emails sent by Piwigo can either use the clear theme (as above) or the dark theme. The email theme no longer depends on the gallery theme.</p>
 
@@ -113,7 +113,7 @@
 
 <h3 id="stats_geo">Geolocate visitors</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-map-history.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-1038531c.png" class="screenshot">
 
 <p>Based on their IP address, find the geolocation of your visitor on page [Administration > Tools > History > Search] with an optional Google map.</p>
 
@@ -153,7 +153,7 @@
 
 <h3 id="number_tags">Number of tags and comments</h3>
 
-<img src="https://piwigo.org/forum/uploads/143984/piwigo-2.6-menu-tags-comments.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-ff03ac13.png" class="screenshot">
 
 <p>The number of tags and comments is now displayed in the menubar.</p>
 
@@ -162,7 +162,7 @@
 
 <h3 id="comment_manager">Comment manager</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-comment-manager.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-0575e78f.png" class="screenshot">
 
 <p>The new User Comment Manager lets you manage all comments, including validated comments.</p>
 
@@ -176,7 +176,7 @@
 
 <h3 id="edit_album">Edit album improved</h3>
 
-<img src="https://piwigo.org/forum/uploads/147347/piwigo-2.6-album-edit-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171531-3f2c4fc7.png" class="screenshot">
 
 <p>Added link to <em>"edit this album"</em> when managing sub-albums.</p>
 

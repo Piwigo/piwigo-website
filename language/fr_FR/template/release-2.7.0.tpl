@@ -77,10 +77,10 @@
 
 <p>Le formulaire d'ajout de photo a été réécrit. La nouvelle version exploite la technologie HTML5 à la place de Flash, ce qui signifie une meilleure compatibilité avec les navigateurs web modernes ainsi qu'une robustesse accrue sur les connexions lentes, grâce au chargement par morceaux. Le glisser/déposer va rendre la sélection de photos bien plus facile à partir de votre navigateur de fichiers !</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-before-selection.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-ec66235f.png" class="screenshot">
 Vous pouvez ouvrir un navigateur de fichiers locaux avec le bouton "+ Ajouter des photos", ou bien vous pouvez glisser/déposer vos fichiers dans la zone appropriée.
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-transfer-in-progress.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-f2026620.png" class="screenshot">
 Pendant le transfert, une avertissement s'affiche si vous essayez de sortir de la page. Vous pouvez aussi annuler le transfert à n'importe quel moment.
 
 <p>Fonctionnalité avancées : maintenant vous pouvez ajouter n'importe quel type de fichier. Dans votre configuration locale, ajoutez conf['upload_form_all_types'] = true; et Piwigo vous permettra d'ajouter n'importe quel fichier avec l'extension dans la liste $conf['file_ext']. Si vous activez un plugin comme VideoJS, vous pourrez ajouter des vidéos. Piwigo crééera automatique une image représentative pour les videos et les documents PDF.</p>
@@ -91,22 +91,22 @@ Pendant le transfert, une avertissement s'affiche si vous essayez de sortir de l
 
 <p>Le nouveau plugin "Take a Tour" sera votre guide dans votre Piwigo. Activez le et suivez les étapes ! Il y a actuellement 3 visites proposées : premier contact, vie privée et nouveautés 2.7. D'autres à venir !</p>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-take-a-tour.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-36702be8.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
 
 <h3 id="batch_manager">Gestion par lot</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-batch-manager-search-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-d302835f.png" class="screenshot">
 <p>Un filtre de recherche a été ajouté au gestionnaire par lot. Il embarque une syntaxe très puissante pour trouver vos photos par dates, tags, poids, nom de fichier, etc. et aussi des options comme la correspondance exacte, le ET/OU (AND/OR), le regroupement ou l'exclusion. Une aide détaillée est disponible en cliquant sur (?). La même syntaxe s'applique à la recherche rapide dans le menu côté galerie.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-duplicates-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-e13155f9.png" class="screenshot">
 <p>Dans la gestion par lot, trouver les doublons non seulement sur les noms de fichier mais aussi sur la date/heure et sur la largeur/hauteur.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-filter-filesize.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9d271af.png" class="screenshot">
 <p>Toujours dans la gestion par lot, trouvez vos photos grâce à un nouveau filtre sur le poids du fichier.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-empty-caddie.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-7a130fc9.png" class="screenshot">
 <p>Nouveau lien tout simple pour vider votre panier en 1 clic.</p>
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -115,7 +115,7 @@ Pendant le transfert, une avertissement s'affiche si vous essayez de sortir de l
 
 <h3 id="search_form">Formulaire de recherche</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-search-form.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f41407c.png" class="screenshot">
 <p>La page de recherche a été retravaillée : il est possible de sélectionner plusieurs propriétés sur lesquelles la recherche va s'appliquer. Nouvelles listes auto-complétées des auteurs, des tags, des albums, etc.</p>
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -124,10 +124,10 @@ Pendant le transfert, une avertissement s'affiche si vous essayez de sortir de l
 
 <h3 id="photo_edit">Edition de photo</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-change-time.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-5407e579.png" class="screenshot">
 <p>Dorénavant vous pouvez modifier l'heure de création de la photo, en plus de la date.</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-edit-photo-zoom.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f287cf4.png" class="screenshot">
 <p>Lorsque vous éditez la photo, vous pouvez cliquer sur la miniature pour ouvrir une taille plus grande, sans quitter la page.</p>
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -136,7 +136,7 @@ Pendant le transfert, une avertissement s'affiche si vous essayez de sortir de l
 
 <h3 id="user_comments">Commentaires utilisateur</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-user-comments-website.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-d4a05bda.png" class="screenshot">
 <p>Vous pouvez désactiver le champ "site web" pour les commentaires utilisateur.</p>
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -145,7 +145,7 @@ Pendant le transfert, une avertissement s'affiche si vous essayez de sortir de l
 
 <h3 id="album_sort_dates">Tri des albums par date</h3>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-albums-sort-by-date.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-ff8d24d8.png" class="screenshot">
 <p>Dorénavant vous pouvez trier vos albums selon la date de création ou la date d'ajout des photos qu'il contient.</p>
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -154,7 +154,7 @@ Pendant le transfert, une avertissement s'affiche si vous essayez de sortir de l
 
 <h3 id="filter_plugins">Filter plugins</h3>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-plugin-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9457b58.png" class="screenshot">
 <p>Nouveau filtre pour trouver plus facilement les plugins à installer. Avec plus de 150 plugins compatibles 2.6, c'est plus que pratique !</p>
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>

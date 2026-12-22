@@ -77,10 +77,10 @@
 
 <p>The web upload form has been rewritten. The new upload form in Piwigo 2.7 is based on HTML5 instead of Flash, it means a better compatibility with modern web browsers as well as an increased reliability using slow connections, thanks to chunked upload. Drag & drop will make photo selection much easier from your file browser!</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-before-selection.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-ec66235f.png" class="screenshot">
 You can open a local file browser with the "+ Add Photos" button, or you can drag & drop files into the files area.
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-upload-form-transfer-in-progress.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-f2026620.png" class="screenshot">
 During upload, a warning will be fired if you try to leave the page. You can cancel the transfer at any time.
 
 <p>Advanced feature : now you can upload any file type. In your local configuration, set conf['upload_form_all_types'] = true; and Piwigo will let you upload any file matching $conf['file_ext']. If you activate a plugin like VideoJS, you will be able to upload videos. Piwigo will automatically generate a representative picture for your videos and PDF files.</p>
@@ -91,22 +91,22 @@ During upload, a warning will be fired if you try to leave the page. You can can
 
 <p>The new plugin "Take a tour" is a live guide within your Piwigo. Activate it and follow the steps! There are currently 3 tours available: "first contact", "privacy" and "new features in 2.7". More to come!</p>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-take-a-tour.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-36702be8.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
 
 <h3 id="batch_manager">Batch Manager</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-batch-manager-search-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-d302835f.png" class="screenshot">
 <p>A search filter has been added to the batch manager. It comes with a powerful syntax to search for photos on dates, tags, size, file name and also search options like exact match, AND/OR, grouping, exclusion. Detailed help is available, just click on the (?). The same powerful syntax applies to the quick search field on the public side menu.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-duplicates-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-e13155f9.png" class="screenshot">
 <p>In the Batch Manager, find duplicates not only on file names but also on date & time and width & height</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-batch-manager-filter-filesize.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9d271af.png" class="screenshot">
 <p>Still in the Batch Manager, find your photos with the new filter on file size.</p>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-empty-caddie.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-7a130fc9.png" class="screenshot">
 <p>Easy action link to empty your caddie in just one click.</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -115,7 +115,7 @@ During upload, a warning will be fired if you try to leave the page. You can can
 
 <h3 id="search_form">Search Form</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-search-form.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f41407c.png" class="screenshot">
 <p>The Search page has been reworked: ability to select properties on which the word search applies, list of authors found in database, auto-complete list of tags, auto-complete list of albums...</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -124,10 +124,10 @@ During upload, a warning will be fired if you try to leave the page. You can can
 
 <h3 id="photo_edit">Photo Edit</h3>
 
-<img src="https://piwigo.org/forum/uploads/152022/piwigo-2.7-change-time.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-5407e579.png" class="screenshot">
 <p>You can now edit the time as well as the date on photos.</p>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-edit-photo-zoom.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-2f287cf4.png" class="screenshot">
 <p>When editing a photo, you can click on its thumbnail to open a bigger size, without leaving the page.</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -136,7 +136,7 @@ During upload, a warning will be fired if you try to leave the page. You can can
 
 <h3 id="user_comments">User Comments</h3>
 
-<img src="https://piwigo.org/forum/uploads/152597/piwigo-2.7-user-comments-website.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-d4a05bda.png" class="screenshot">
 <p>You can disable the website field in user comments.</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -145,7 +145,7 @@ During upload, a warning will be fired if you try to leave the page. You can can
 
 <h3 id="album_sort_dates">Sort Albums by Date</h3>
 
-<img src="https://piwigo.org/forum/uploads/153704/piwigo-2.7-albums-sort-by-date.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-ff8d24d8.png" class="screenshot">
 <p>Now you can sort your albums based on the photos creation date or posted date.</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>
@@ -154,7 +154,7 @@ During upload, a warning will be fired if you try to leave the page. You can can
 
 <h3 id="filter_plugins">Filter plugins</h3>
 
-<img src="https://piwigo.org/forum/uploads/154156/piwigo-2.7-plugin-filter.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171532-f9457b58.png" class="screenshot">
 <p>New filter to find your plugins easily before install. With 150+ plugins compatible with Piwigo 2.6, it's more than helpful!</p>
 
 <div class="back_overview"><a href="#overview">↑ back to overview</a></div>

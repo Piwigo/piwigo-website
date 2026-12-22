@@ -93,7 +93,7 @@
 
 <p>Her fotoğraf 9 farklı boyutta otomatik olarak oluşturulur: kare, thumbnail, XXS-en küçük, XS-ekstra küçük, S-küçük, M-orta, L-geniş, XL-daha geniş, XXL-en geniş. Boyutlandırma taleplere göre oluşturulur.  Örneğin: Bir fotoğrafın XXL boyutta oluşturulması seçilmezse o boyutta oluşturulmayacaktır. Boyutlandırmayı kendi istediğiniz şekilde ayarlayabilirsiniz.</p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-multiple-size-configuration-screen.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-580a90ba.png" class="screenshot">
 
 <p>Galerilerinizde ziyaretçilerin görmesi gereken boyutları ayarlayabilirsiniz ve ziyaretçilerin tümünde bu boyutlandırma geçerli olacaktır..</p>
 
@@ -119,7 +119,7 @@
 <iframe width="720" height="405" src="http://www.youtube.com/embed/hxA_HUesoOU?rel=0" frameborder="0" allowfullscreen></iframe>
 </p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-watermark-configuration-screen.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-fa7a7e03.png" class="screenshot">
 
 <p>Kendi oluşturduğunuz watermark ı PNG dosyası olarak fotoğraflar üzerine entegre edebilirsiniz. Biz şeffaf arka plan kullanmanızı öneriyoruz. Watermark yapılandırma ekranından fotoğraf üzeirnde Watermark uygulayacağınız yeri ve görüntü opaklığını ayarlayabilirsiniz. Piwigo watermark eklenmiş fotoğrafları otomatik olarak yeniler.</p>
 
@@ -129,15 +129,15 @@
 
 <h3 id="elegant">"Elegant" - yeni varsayılan tema</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-default-theme-elegant-albums.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-4ed5dbc2.jpg" class="screenshot">
 
 <p>Yeni Varsayılan Tema <em>"Elegant"</em>: gri renkler, basit dizayn, daha az sınırlar.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-default-theme-elegant-album-thumbnails.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-df91d21e.jpg" class="screenshot">
 
 <p>Slide olarak basit bir tıklama ile menü yü gösterip/ gizlayebilir siniz.</p>
 
-<img src="https://piwigo.org/forum/uploads/128846/piwigo-2.4-photo-properties-on-gallery.jpg" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-3613a33a.jpg" class="screenshot">
 
 <p>Slide menü paneli ayrıca fotoğraf özellikleir, kullanıcı yorumları, sayfasında da yeralmaktadır. </p>
 
@@ -149,7 +149,7 @@
 
 <h3 id="applications">Fotoğraf Ekleme - "applications" ekranı</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-add-photos-applications.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-eac56739.png" class="screenshot">
 
 <p><em>"Piwigo Uploader"</em> ekranı daha geniş bir <em>"Applications"</em> ekranı ile değiştirilebilir.  Upload Programları  pLoader, iOS/Android için Piwigo Mobile, iPhoto, Aperture, Lightroom, Shotwell, digiKam ve ReGalAndroid.</p>
 
@@ -161,19 +161,19 @@
 <iframe width="720" height="405" src="http://www.youtube.com/embed/laSD8JCn6gI?rel=0" frameborder="0" allowfullscreen></iframe>
 </p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-hidden-options.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-07333816.png" class="screenshot">
 
 <p>Listedeki bir albüm üzerine geldiğinizde albüm ayarları ve bağlantıları görüntülenir.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-save-manual-order.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-acf19e48.png" class="screenshot">
 
 <p>Sürükle bırak özelliği ile albüm sırasını ve özelliklerini değiştirebilir ve sonunda  <em>"save manual order"</em> yerinden ayarlarınızı kaydedebilirsiniz.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-create-album.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-724f740a.png" class="screenshot">
 
 <p><em>"create a new album"</em> Tıklarsanız Albüm oluşturma formunu görüntüleyebilirsiniz.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-administration-album-redesign-automatic-sort.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-996983d1.png" class="screenshot">
 
 <p><em>"apply automatic sort order"</em> tıkladığınızda albümlerinizi otomatik olarak sıralayabilirsiniz.</p>
 
@@ -181,7 +181,7 @@
 
 <p>Albüm ekranı için yönetim paneli basit kullanıcı ayarları göz önünde bulundurularak yeniden tasarlandı.<em> Fotoğraf sıralama düzeni</em> ve  <em>yetkilendirme</em> ayarları gibi ayarlar farklı sekmeler altına taşındı.</p>
 
-<img src="https://piwigo.org/forum/uploads/128846/piwigo-2.4-album-permissions.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-6ad0addb.png" class="screenshot">
 
 <p>Albümler için Özel/Herkese Görünür Özellik ayarları Albüm Özellikleri bölümünden buraya taşındı. The <em>"Guruplar ve kullanıcılar"</em> bölümünde otomatik tamamlama özelliği vardır.</p>
 
@@ -191,11 +191,11 @@
 
 <p>Her resim için  <em>Zoom</em> ve <em>Edit</em> linkleri mevcuttur. <em>Zoom</em> linkine tıkladığınızda fotoğrafın M boyutunu bir lightbox içinde gösterir. <em>Edit</em> linkine tıkladığınızda fotoğraf için yönetim ekranı açılır ve tüm değişiklikleri bu ekrandan yapabilirsiniz.</p>
 
-<img src="https://piwigo.org/forum/uploads/126782/piwigo-2.40beta1-batch-manager-zoom-link.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-8b5db567.png" class="screenshot">
 
 <p>Action menüsüne <em>Move to album</em> özelliği eklendi. Bu özellik ile resmi  <em>bir albüme ekleyebilir</em> + <em>albümden çıkarabilirsiniz</em>.Aşağıdaki ekrandan da görebileceğiniz gibi yeni albüm oluşturabileceksiniz.</p>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-batch-manager-move-photos.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-a6b9b9bf.png" class="screenshot">
 
 <p>The <em>privacy level filter</em> has been improved to include a checkbox to allow photos with a lower privacy level to be displayed along with those of the privacy level selected.</p>
 
@@ -217,7 +217,7 @@
 
 <h3 id="photo_admin">Fotoğraf yönetim ekranı - tekrar tasarlandı</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-photo-administration-screen-redesign.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-f3253054.png" class="screenshot">
 
 <p>Fotoğraf ile ilgili ayarları tek bir sayfada yapabilmeniz için fotoğraf yönetim ekranı yeni bir görüntü aldı. TExt linkleri iconlarla ve fotoğraf özellikleri ile değiştirildi( fotoğraf boyutları, ziyaretçi sayıları, vb).</p>
 
@@ -225,7 +225,7 @@
 
 <h3 id="username">Kullanıcı adı değiştirme</h3>
 
-<img src="https://piwigo.org/forum/uploads/127519/piwigo-2.4.0beta2-change-username.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-6ecd91bf.png" class="screenshot">
 
 <p>Kullanıcı profilinde, Administrator kullanıcı isimlerini değiştirme hakkına sahip oldu. Kullanıcı ismi değiştikten sonra kullanıcıya mail ile bilgilendirme mesajı gönderilir.</p>
 
@@ -233,7 +233,7 @@
 
 <h3 id="notification">Kullanıcı kaydı ve E-posta Bildirimi</h3>
 
-<img src="https://piwigo.org/forum/uploads/127519/piwigo-2.4.0beta2-send-user-connection-settings-by-email.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-0f1614d8.png" class="screenshot">
 
 <p>Yeni bir kullanıcı üye olduğunda veya Admin tarafından yeni bir kullanıcı eklendiğinde, Galeri adresi, kullanıcı adı ve şifresi otomatik olarak kullanıcıya mail ile bildirilir.</p>
 
@@ -241,7 +241,7 @@
 
 <h3 id="admin_menubar">Yönetim Menüsü- tekrar tasarlandı</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-new-administration-menubar.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-4e31cfd8.png" class="screenshot">
 
 <p>Admin Yönetim Menüsü yeni simgelerle tasarlandı.</p>
 
@@ -249,7 +249,7 @@
 
 <h3 id="sort_comments">Kullanıcı yorumlarını sıralama</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-comments-sort-order.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-b76579b2.png" class="screenshot">
 
 <p>Kullanıcı yorumlarını en yeni ve en eski yorumları gösterebilecek şekilde sıralayabilirsiniz. Galeri içinde gezinirken ziyaretçiler tek tıklama ile bu özelliği kullanabilirler.</p>
 
@@ -263,13 +263,13 @@
 
 <p>The <em>Center of interest</em> is the most meaningful area of the photo. For photo sizes with crop, such as <em>"Square"</em>, Piwigo will do its best to include the center of interest. By default, the center of interest is placed in the middle of the photo. You can drag and expand this area's location and size.</p>
 
-<img src="https://piwigo.org/forum/uploads/129585/piwigo-2.4-center-of-interest.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171529-15ca2d3f.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ başa dön</a></div>
 
 <h3 id="sort_options">Sort order options - redesigned</h3>
 
-<img src="https://piwigo.org/forum/uploads/128192/piwigo-2.4-new-sort-orders-labels.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171530-cb2f1de8.png" class="screenshot">
 
 <p>We have added new sorting options such as <em>sort by photo title</em> (instead of just by file name) and clarified the sort order labels. These settings are available in the administration panel and also on the gallery side.</p>
 

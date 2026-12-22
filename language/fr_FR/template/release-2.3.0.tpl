@@ -90,7 +90,7 @@
   <li>les informations de second niveau (auteur, version et description) sont cachées par défaut, ce qui permet un affichage plus compact</li>
 </ol>
 
-<img src="https://piwigo.org/forum/uploads/122461/piwigo230beta1_01_plugin_manager.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171534-e89db5c2.png" class="screenshot">
 
 <p>Autre changement plus mineur : seuls les utilisateurs ayant le statut <em>webmestre</em> peuvent activer et désactiver les plugins. Le statut <em>administrateur</em> ne suffit plus.</p>
 
@@ -100,7 +100,7 @@
 
 <p>Le formulaire d'ajout de photos a été sérieusement amélioré. Vous trouverez un sélectionneur d'album simplifié, les contraintes de poids et de dimensions affichées avant la sélection des photos, le bouton de sélection des photos enfin traduit en Français (c'était plus compliqué qu'il n'y paraît), une barre de progression pour l'ensemble du lot de photos et enfin la visualisation des photos ajoutées au fur et à mesure.</p>
 
-<img src="https://piwigo.org/forum/uploads/124400/piwigo-230RC1-upload-form.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171534-f7b336eb.png" class="screenshot">
 
 <p>Le moteur du formulaire d'ajout a également subit une légère modification : au lieu de définir le niveau de confidentialité et l'association à l'album à la fin du transfert de toutes les photos, Piwigo 2.3 réalise ces opérations individuellement pour chaque photo. Résultat : plus de photos orphelines en cas de plantage sur l'une des 40 photos du lot.</p>
 
@@ -118,7 +118,7 @@
 
 <p>Nous avons intégré le plugin <em>Piwigo AutoUpgrade</em> dans les fonctionnalités de base de Piwigo. Vous pouvez trouver ce gestionnaire sur l'écran [Administration > Outils > Mises à jour]. Il gère à la fois les mises à jour du coeur de Piwigo et ses extensions (plugins, thèmes et langues).</p>
 
-<img src="https://piwigo.org/forum/uploads/122461/piwigo230beta1_02_updates.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171534-8bc1c231.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
 
@@ -126,7 +126,7 @@
 
 <p>L'infobulle sur les miniatures a été complètement revue, tout comme le texte alternatif (l'attribut "alt" en HTML, pour les connaisseurs). L'objectif est double : améliorer le référencement par les moteurs de recherche et fournir des informations plus pertinentes pour les visiteurs "humains".</p>
 
-<img src="https://piwigo.org/forum/uploads/124400/piwigo-230RC1-tooltip-on-thumbnail.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171534-8d799fae.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
 
@@ -134,7 +134,7 @@
 
 <p>Le titre de la galerie peut être automatiquement utilisé dans la bannière. Simple et pratique.</p>
 
-<img src="https://piwigo.org/forum/uploads/124400/piwigo-230RC1-gallery_title-in-page-banner.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-af6cfbff.png" class="screenshot">
 
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -143,7 +143,7 @@
 
 <p>La fonctionnalité <em>"Perte du mot de passe"</em> a été complètement réécrite. La nouvelle version permet aux administrateurs de réinitialiser leur mot de passe sans devoir toucher directement à la base de données.</p>
 
-<img src="https://piwigo.org/forum/uploads/124400/piwigo-230RC1-lost-password-redesigned.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-b2f21b21.png" class="screenshot">
 
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -152,7 +152,7 @@
 
 <p>La barre de menu est visible sur toutes les pages, y compris la page des tags, le profil utilisateur, la page des commentaires ou celle d'enregistrement.</p>
 
-<img src="https://piwigo.org/forum/uploads/122461/piwigo230beta1_04_menubar_on_all_pages.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171534-c1f3c785.png" class="screenshot">
 
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -161,7 +161,7 @@
 
 <p>Dorénavant vous pouvez fusionner plusieurs tags sans perdre les associations avec les photos.</p>
 
-<img src="https://piwigo.org/forum/uploads/124400/piwigo-230RC1-merge-tags.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171533-e396f79e.png" class="screenshot">
 
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -170,11 +170,11 @@
 
 <p>La possibilité de regénérer les photos taille web et les miniatures a été ajouté au gestionnaire par lot.</p>
 
-<img src="https://piwigo.org/forum/uploads/122461/piwigo-2.3-regenerate-websize-configure.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-6d8fad64.png" class="screenshot">
 
 <p>Lorsque vous regénérez une photo taille web, par défaut Piwigo la crééera à partir de la version HD (haute définition). Si la HD n'est pas disponible et que l'actuelle photo taille web est plus grande que les valeurs de redimensionnement, alors Piwigo l'utilisera comme HD et créera la nouvelle taille web à partir de l'ancienne.</p>
 
-<img src="https://piwigo.org/forum/uploads/122461/piwigo-2.3-regenerate-websize-processing.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-f0101d79.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
 
@@ -182,7 +182,7 @@
 
 <p>La possibilité de retailler les miniatures a été ajouté au gestionnaire par lot. Vous pouvez ainsi créer des miniatures carrées ou panoramiques par exemple, sans avoir besoin d'installer un plugin.</p>
 
-<img src="https://piwigo.org/forum/uploads/122461/piwigo230beta1_03_crop_thumbnails.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171534-d4cd5b1d.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
 
@@ -190,7 +190,7 @@
 
 <p>A partir de Piwigo 2.3, vous pouvez définir l'ordre par défaut des photos sans écrire de code SQL (pour une utilisation avancée, il est toujours possible de surcharger ce paramétrage avec le fichier de configuration locale).</p>
 
-<img src="https://piwigo.org/forum/uploads/123204/piwigo-2.3.0beta2-default_sort_order_user_interface.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-2fa4b0ec.png" class="screenshot">
 
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
@@ -199,7 +199,7 @@
 
 <p>Vous pouvez appliquer les permissions d'un album (comme par exemple <em>Fêtes</em>) à ses sous-albums (<em>Fêtes / Noël 2011</em> et <em>Fêtes / Soirée nouvel an 2012</em>).</p>
 
-<img src="https://piwigo.org/forum/uploads/124400/piwigo-230RC1-permissions-on-subalbums.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171534-72a12c4d.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
 
@@ -207,7 +207,7 @@
 
 <p>Lorsque vous activez le plugin LocalFiles Editor (disponible par défaut), un nouveau lien - <em>CSS</em> - apparaît pour chaque thème actif de l'écran [Administration > Configuration > Thèmes]. Il permet simplement d'ouvrir LocalFiles Editor sur le fichier CSS adéquat.</p>
 
-<img src="https://piwigo.org/forum/uploads/123204/piwigo-2.3.0beta2-CSS-shortcut.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-4960d4df.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
 
@@ -215,11 +215,11 @@
 
 <p>Votre galerie est disponible en Français, Anglais, Suédois et Chinois ? Vous pouviez déjà rendre multilingue la majorité des libellés grâce au plugin <em>Extended Description</em>, de la description de la photo au nom de l'album en passant par la bannière de la galerie. A partir de Piwigo 2.3, vous pouvez également avoir des tags multilingues.</p>
 
-<img src="https://piwigo.org/forum/uploads/123204/piwigo-2.3-multilanguage-tags-create.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-e687bcfe.png" class="screenshot">
 
 <p>Dans la liste de suggestion automatique qui apparaît lorsque vous ajoutez des tags à une photo, toutes les versions multilingues d'un même tag sont proposées.</p>
 
-<img src="https://piwigo.org/forum/uploads/123204/piwigo-2.3-multilanguage-tags-add.png" class="screenshot">
+<img src="https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222171528-b3e7a716.png" class="screenshot">
 
 <div class="back_overview"><a href="#overview">↑ retour au survol</a></div>
 
