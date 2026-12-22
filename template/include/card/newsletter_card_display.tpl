@@ -1,4 +1,4 @@
-﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/newsletter_card.css">
+﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/newsletter_card.css'|porg_versioned}">
 
 <div class="container my-5">
 	<div class="row g-4 newsletter-cards-grid">

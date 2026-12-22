@@ -1,7 +1,7 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/home.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/triple_true.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/menu/mini_menu_item.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/card/get_started.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/home.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/triple_true.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/menu/mini_menu_item.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/card/get_started.css'|porg_versioned}">
 <div class="page-wrapper">
   <section class="pwg-banner container-fluide">
     <div class="container">

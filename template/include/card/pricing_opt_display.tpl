@@ -1,4 +1,4 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/card/pricing_option.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/card/pricing_option.css'|porg_versioned}">
 
 <section class="pricing-global-wrapper">
 
@@ -63,4 +63,4 @@
 	</div>
 </section>
 
-<script src="{$PORG_ROOT_URL_PLUGINS}js/pricing_tooltip.js"></script>
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/pricing_tooltip.js'|porg_versioned}"></script>

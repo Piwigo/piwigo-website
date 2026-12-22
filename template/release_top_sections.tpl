@@ -1,4 +1,4 @@
-  <link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/release.css">
+  <link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/release.css'|porg_versioned}">
 
   <section class="container release-top">
     <div class="row justify-content-center">

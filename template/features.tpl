@@ -1,10 +1,10 @@
-﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/menu/horizontal_menu.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/features.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/global_text_image.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/triple_true.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/get_started.css">
-<script src="{$PORG_ROOT_URL_PLUGINS}js/horizontal_menu.js"></script>
-<script src="{$PORG_ROOT_URL_PLUGINS}js/features_menu_content.js"></script>
+﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/menu/horizontal_menu.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/features.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/global_text_image.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/triple_true.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/get_started.css'|porg_versioned}">
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/horizontal_menu.js'|porg_versioned}"></script>
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/features_menu_content.js'|porg_versioned}"></script>
 
 
 <section class="features-header container-fluid">

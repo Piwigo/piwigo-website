@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/pages/use_cases.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/get_started.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/pages/use_cases.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/get_started.css'|porg_versioned}">
 
 <div class="use-cases-content">
   {include file='template/use_cases/parts/top_page.tpl' title={'use cases perso header title'|translate}

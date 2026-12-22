@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/plugins_by_plan.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/buttons/pricing_switch.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/plugins_by_plan.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/buttons/pricing_switch.css'|porg_versioned}">
 
 <section class="plugins-title mb-0">
   <div class="container justify-content-center">
@@ -144,7 +144,7 @@
   </div>
 </section>
 
-<script src="{$PORG_ROOT_URL}js/plugins_switch.js"></script>
+<script src="{$PORG_ROOT_URL}{'js/plugins_switch.js'|porg_versioned}"></script>
 
 {literal}
   <script>

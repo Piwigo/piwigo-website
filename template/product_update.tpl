@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/pages/product_update.css">
-<script src="{$PORG_ROOT_URL_PLUGINS}js/product_update.js"></script>
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/pages/product_update.css'|porg_versioned}">
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/product_update.js'|porg_versioned}"></script>
 
 <section class="product-update-header">
   <div class="product-update-content">

@@ -1,5 +1,5 @@
-﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/global_text_image.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/triple_true.css">
+﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/global_text_image.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/triple_true.css'|porg_versioned}">
 
 <section class="feature-section py-5">
     <div class="container">

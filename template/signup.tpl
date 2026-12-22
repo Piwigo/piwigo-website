@@ -1,7 +1,7 @@
 ﻿{*
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/contact.css"> *}
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/buttons/common_button.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/signup.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/contact.css'|porg_versioned}"> *}
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/buttons/common_button.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/signup.css'|porg_versioned}">
 
 <style>
   input:-webkit-autofill~.p-boxed {
@@ -171,7 +171,7 @@
     }, 150);
   });
 </script>
-<script src="{$PORG_ROOT_URL}js/signup.js"></script>
+<script src="{$PORG_ROOT_URL}{'js/signup.js'|porg_versioned}"></script>
 <script>
   document.addEventListener('DOMContentLoaded', function() {
     const form = document.getElementById('signupForm');

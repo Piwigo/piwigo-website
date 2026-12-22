@@ -1,6 +1,6 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/newsletters.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/card/newsletter_card.css">
-<script src="{$PORG_ROOT_URL_PLUGINS}js/newsletters.js"></script>
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/newsletters.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/card/newsletter_card.css'|porg_versioned}">
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/newsletters.js'|porg_versioned}"></script>
 
 <section class="container-fluide newsletter-header">
   <div class="container">

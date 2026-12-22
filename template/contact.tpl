@@ -1,5 +1,5 @@
-﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/contact.css">
-<script src="{$PORG_ROOT_URL_PLUGINS}js/contact.js"></script>
+﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/contact.css'|porg_versioned}">
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/contact.js'|porg_versioned}"></script>
 
 <section class="contact-header">
   <div class="container justify-content-center d-flex">

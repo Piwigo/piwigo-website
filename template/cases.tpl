@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/cases.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/card/get_started.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/cases.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/card/get_started.css'|porg_versioned}">
 
 <div class="mt-5 pt-5">
 

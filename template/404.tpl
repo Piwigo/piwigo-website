@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/404.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/buttons/common_button.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/404.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/buttons/common_button.css'|porg_versioned}">
 
 <section class="container-fluid container-error404 d-flex align-items-center justify-content-center">
   <div class="container equal content-error404">

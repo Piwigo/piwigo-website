@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/cases.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/release16.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/cases.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/release16.css'|porg_versioned}">
 
 <section class="container cases-header">
   <div class="row justify-content-center">
@@ -171,4 +171,4 @@
   </div>
 </section>
 
-<script src="{$PORG_ROOT_URL_PLUGINS}js/cases.js"></script>
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/cases.js'|porg_versioned}"></script>

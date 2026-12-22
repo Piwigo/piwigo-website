@@ -1,4 +1,4 @@
-<script src="{$PORG_ROOT_URL_PLUGINS}js/header.js"></script>
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/header.js'|porg_versioned}"></script>
 
 <nav class="navbar navbar-default navbar-expand-lg">
   <div class="container d-flex justify-content-between align-items-center">

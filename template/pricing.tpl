@@ -1,9 +1,9 @@
-﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/pricing.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/buttons/pricing_switch.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/card/pricing_option.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/card/compare_plan_table.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/card/faq_item.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/card/global_text_image.css">
+﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/pricing.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/buttons/pricing_switch.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/card/pricing_option.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/card/compare_plan_table.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/card/faq_item.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/card/global_text_image.css'|porg_versioned}">
 
 <section class="pricing-header-main container-fluid  pb-0">
 	<div class="row align-items-center text-center">
@@ -87,5 +87,5 @@
 	</div>
 </section>
 
-<script src="{$PORG_ROOT_URL}js/pricing_switch.js"></script>
-<script src="{$PORG_ROOT_URL}js/compare_toggle.js"></script>
+<script src="{$PORG_ROOT_URL}{'js/pricing_switch.js'|porg_versioned}"></script>
+<script src="{$PORG_ROOT_URL}{'js/compare_toggle.js'|porg_versioned}"></script>

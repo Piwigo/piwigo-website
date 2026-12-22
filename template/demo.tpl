@@ -1,4 +1,4 @@
-﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/demo.css">
+﻿<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/demo.css'|porg_versioned}">
 
 <div class="demo-page mt-5 pt-5">
 

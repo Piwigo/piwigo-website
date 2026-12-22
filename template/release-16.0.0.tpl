@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/release16.css">
-<script src="{$PORG_ROOT_URL_PLUGINS}js/release16.js"></script>
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/release16.css'|porg_versioned}">
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/release16.js'|porg_versioned}"></script>
 
 <section class="container release-notes-intro release-top">
   <div class="row align-items-center">

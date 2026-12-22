@@ -1,6 +1,6 @@
 {* Piwigo 17 reuses the layout of the Piwigo 16 release page (css/pages/release16.css + js/release16.js) *}
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/release16.css">
-<script src="{$PORG_ROOT_URL_PLUGINS}js/release16.js"></script>
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/release16.css'|porg_versioned}">
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/release16.js'|porg_versioned}"></script>
 
 {* until a 17.x maintenance release exists, $download_versions is empty: download 17.0.0 itself *}
 {if !empty($download_versions)}

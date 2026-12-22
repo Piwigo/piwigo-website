@@ -1,4 +1,4 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/book_a_meeting.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/book_a_meeting.css'|porg_versioned}">
 
 <section class="container py-5 mt-3 mb-4">
   <div class="row text-center justify-content-center">

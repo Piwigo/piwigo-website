@@ -1,4 +1,4 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/pages/get_involved.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/pages/get_involved.css'|porg_versioned}">
 
 <section class="container container-toppage">
   <div class="row text-center justify-content-center">

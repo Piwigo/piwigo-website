@@ -984,4 +984,25 @@ function get_ressources($ressources_type, $get_types = false)
 
   return $items;
 }
+
+/**
+ * Returns the path of a file of the plugin, followed by its modification
+ * date ("css/common.css?20261222154210"): the URL changes when the file
+ * changes, so browsers don't keep an old version in their cache.
+ *
+ * Used in templates with the modifier porg_versioned.
+ */
+function porg_versioned_path($path)
+{
+  static $versions = array();
+
+  if (!isset($versions[$path]))
+  {
+    $filemtime = @filemtime(PORG_PATH . $path);
+    $versions[$path] = (false === $filemtime) ? $path : $path . '?' . date('YmdHis', $filemtime);
+  }
+
+  return $versions[$path];
+}
+
 ?>

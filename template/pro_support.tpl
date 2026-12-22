@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/pages/pro_support.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/card/get_started.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/pages/pro_support.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/card/get_started.css'|porg_versioned}">
 
 <section class="container container-toppage">
   <div class="row text-center justify-content-center">

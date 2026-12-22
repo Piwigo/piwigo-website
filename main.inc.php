@@ -151,6 +151,16 @@ function porg_add_methods($arr)
 
 }
 
+/* Smarty modifiers of the plugin, before any template is used (pages and API) */
+add_event_handler('init', 'porg_register_template_modifiers', EVENT_HANDLER_PRIORITY_NEUTRAL - 10);
+function porg_register_template_modifiers()
+{
+  global $template;
+
+  // {'css/common.css'|porg_versioned} gives css/common.css?20261222154210
+  $template->smarty->registerPlugin('modifier', 'porg_versioned', 'porg_versioned_path');
+}
+
 /* Load Piwigo.org header */
 add_event_handler('init', 'porg_load_header');
 function porg_load_header()

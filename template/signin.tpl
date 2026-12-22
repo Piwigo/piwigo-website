@@ -1,5 +1,5 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/buttons/common_button.css">
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}css/pages/signin.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/buttons/common_button.css'|porg_versioned}">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL}{'css/pages/signin.css'|porg_versioned}">
 
 <section class="signin-header container-fluid d-flex flex-column align-items-center">
   <div class="title-container">

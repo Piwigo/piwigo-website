@@ -346,7 +346,7 @@
 </section>
 </div>
 
-<script src="{$PORG_ROOT_URL_PLUGINS}js/release-major.js"></script>
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/release-major.js'|porg_versioned}"></script>
 
 <section class="container" id="download_details">
   <div class="row justify-content-center">

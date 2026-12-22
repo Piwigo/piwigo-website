@@ -1,4 +1,4 @@
-<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}css/pages/users.css">
+<link rel="stylesheet" type="text/css" href="{$PORG_ROOT_URL_PLUGINS}{'css/pages/users.css'|porg_versioned}">
 
 <section class="container container-toppage">
   <div class="row text-center justify-content-center">
@@ -172,7 +172,7 @@
   </div>
 </section>
 
-<script src="{$PORG_ROOT_URL_PLUGINS}js/users.js"></script>
+<script src="{$PORG_ROOT_URL_PLUGINS}{'js/users.js'|porg_versioned}"></script>
 {literal}
   <script>
     document.addEventListener('DOMContentLoaded', function() {
