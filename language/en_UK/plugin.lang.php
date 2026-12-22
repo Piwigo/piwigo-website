@@ -303,3 +303,8 @@ $lang['Batch manager redesign'] = 'Batch manager redesign';
 $lang['Standard pages'] = 'Standard pages';
 $lang['API keys'] = 'API keys';
 $lang['Docker image'] = 'Docker image';
+
+// Piwigo 17
+$lang['Macadamia theme'] = 'Macadamia theme';
+$lang['People'] = 'People';
+$lang['Macadamia theme, people, Piwigo AI.'] = 'Macadamia theme, people, Piwigo AI.';

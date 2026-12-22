@@ -378,6 +378,26 @@
   }
 }
 
+/* interview with the photo on the left and all the text on its right (release 17) */
+.interview-photo-left .photo {
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .interview.interview-photo-left {
+    grid-template-columns: 175px 1fr;
+  }
+
+  .interview.interview-photo-left .photo {
+    justify-self: start;
+    margin-bottom: 0;
+  }
+
+  .interview.interview-photo-left .interview-text p {
+    margin-bottom: 1rem;
+  }
+}
+
 #technical-first-paragraph a {
   color: var(--main_flash_green) !important;
   text-decoration: none !important;

@@ -279,3 +279,8 @@ $lang['Batch manager redesign'] = 'Refonte de la gestion par lot';
 $lang['Standard pages'] = 'Pages standard';
 $lang['API keys'] = 'clés d\'API';
 $lang['Docker image'] = 'Image Docker';
+
+// Piwigo 17
+$lang['Macadamia theme'] = 'Thème Macadamia';
+$lang['People'] = 'Personnes';
+$lang['Macadamia theme, people, Piwigo AI.'] = 'Thème Macadamia, personnes, Piwigo AI.';
