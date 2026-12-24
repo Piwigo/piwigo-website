@@ -526,7 +526,9 @@ SELECT
 ;';
   $install_exts = query2array($query, 'eidx');
 
-  $last_seen_on_updates = array();
+  // the same extension can be listed several times: a plugin copied in two
+  // directories shares the same eid. Each eid must be used only once.
+  $seen_eids = array();
   $usage_updates = array();
 
   foreach (array('plugins', 'themes') as $ext_type)
@@ -561,9 +563,10 @@ SELECT
             'last_seen_on' => $dbnow,
           )
         );
+        $exts[$eid] = true;
       }
 
-      $last_seen_on_updates[] = array('eid'=>$eid, 'last_seen_on'=>$dbnow);
+      $seen_eids[$eid] = $eid;
 
       if (!isset($install_exts[$eid]))
       {
@@ -580,6 +583,7 @@ SELECT
             'last_seen' => $dbnow,
           )
         );
+        $install_exts[$eid] = true;
       }
 
       $usage_updates[$eid] = array(
@@ -592,11 +596,16 @@ SELECT
     }
   }
 
-  mass_updates(
-    PORG_INSTALL_EXTENSIONS_TABLE,
-    array('primary' => array('eid'), 'update' => array('last_seen_on')),
-    $last_seen_on_updates
-  );
+  // same value for all extensions: no need for mass_updates and its temporary table
+  if (count($seen_eids) > 0)
+  {
+    $query = '
+UPDATE '.PORG_INSTALL_EXTENSIONS_TABLE.'
+  SET last_seen_on = \''.$dbnow.'\'
+  WHERE eid IN ('.implode(',', $seen_eids).')
+;';
+    pwg_query($query);
+  }
 
   mass_updates(
     PORG_INSTALL_EXTENSION_USAGE_TABLE,
