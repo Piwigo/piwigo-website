@@ -329,6 +329,12 @@ SELECT
     }
   }
 
+  // added in Piwigo 17.0.0, remains null (unknown) for older versions
+  if (in_array($data['technical']['sodium'] ?? null, array('yes', 'no'), true))
+  {
+    $install['sodium'] = 'yes' == $data['technical']['sodium'] ? 'true' : 'false';
+  }
+
   foreach (array('php_version', 'piwigo_version', 'os_version', 'db_version') as $input_key)
   {
     $install[$input_key] = pwg_db_real_escape_string(substr($data['technical'][$input_key], 0, 255));
