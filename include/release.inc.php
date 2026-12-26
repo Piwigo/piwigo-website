@@ -51,6 +51,9 @@ if (isset($porg_releases[$version]['subtitle'])) {
   $summary = l10n($porg_releases[$version]['subtitle']);
 }
 
+/* Not released yet: the page is online, but there is nothing to download */
+$is_preview = (isset($porg_releases[$version]['show_in_changelogs']) and !$porg_releases[$version]['show_in_changelogs']);
+
 /* Release date */
 $released_on = format_date($porg_releases[$version]['released_on'], ['day', 'month', 'year']);
 
@@ -293,6 +296,7 @@ $template->assign(
   array(
     'md5sum' => $md5sum,
     'released_on' => $released_on,
+    'is_preview' => $is_preview,
     'summary' => $summary,
     'bugs' => !empty($bugs) ? $bugs : null,
     'features' => !empty($features) ? $features : null,

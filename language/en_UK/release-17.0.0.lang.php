@@ -3,6 +3,10 @@ $lang['pwg_org_release17_title'] = 'A fresh look, with people at its heart.';
 $lang['pwg_org_release17_intro_desc'] = 'Piwigo 17 comes with Macadamia, a brand new theme, and a new way to organize your photos: people. You can now associate the people who appear in your photos and browse your gallery person by person. Administrators get a global search, a mosaic view in the album manager and faster batch editing, while Piwigo AI enters open beta to describe your photos and help you find them.';
 $lang['pwg_org_release17_intro_short_text'] = 'Under the hood, Piwigo 17 switches its database to InnoDB and utf8mb4 (emojis are now welcome in your gallery 🎉), and its API becomes faster and more flexible.';
 
+// Before the release
+$lang['pwg_org_release17_preview'] = 'Piwigo 17.0.0 is not released yet: this page is a preview.';
+$lang['pwg_org_release17_preview_date'] = 'The release is planned for %s.';
+
 // Generic
 $lang['Interview %s'] = '%s\'s interview';
 $lang['Technical features'] = 'Technical features';

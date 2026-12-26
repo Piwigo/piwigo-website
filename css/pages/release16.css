@@ -16,6 +16,14 @@
   padding: 0 60px;
 }
 
+.release-preview {
+  padding: 15px 20px;
+  color: var(--dark_green);
+  background-color: var(--clear_green);
+  border: 1px solid var(--main_flash_green);
+  border-radius: 5px;
+}
+
 .release-date {
   font-family: "Kanit", sans-serif;
   font-weight: 400;

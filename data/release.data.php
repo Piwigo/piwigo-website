@@ -3,7 +3,7 @@ $porg_releases = array(
 
   // TODO on release day: set released_on and md5sum, then set show_in_changelogs to true
   // (false keeps 17.0.0 out of the "latest version" and product updates, while
-  // /release-17.0.0 can be previewed)
+  // /release-17.0.0 can be previewed: without any download, with a message)
   '17.0.0' => array(
     'released_on' => '2026-12-31 12:00:00',
     'md5sum' => 'TODO',

@@ -15,6 +15,12 @@
       <h1 class="orange-text mb-3">Piwigo 17</h1>
       <p class="h1-subtitle release-title mb-4">{'pwg_org_release17_title'|translate}</p>
 
+{if $is_preview}
+      <div class="release-preview">
+        <p class="mb-1"><strong>{'pwg_org_release17_preview'|translate}</strong></p>
+        <p class="mb-0">{'pwg_org_release17_preview_date'|translate:$released_on}</p>
+      </div>
+{else}
       <div class="mb-2">
         {include file='template/include/buttons/button.tpl' variant='menu_btn_green' label={'Download Piwigo %s'|translate:$latest_download_version}
         href="//piwigo.org/download/dlcounter.php?code={$latest_download_version}"}
@@ -24,6 +30,7 @@
 
       <a href="#download_details"
         class="release-date threec-text underlined-text">{'Download details and older versions'|translate}</a>
+{/if}
 
     </div>
     <div class="col-sm-12 col-md-6 text-center">
@@ -74,8 +81,10 @@
             href="#api">{'pwg_org_release17_menu_api'|translate}</a>
           <a class="nav-link minimenus-item icon-wrench"
             href="#technical_features">{'pwg_org_release17_menu_technical_features'|translate}</a>
+{if !$is_preview}
           <a class="nav-link minimenus-item icon-download"
             href="#download_details">{'pwg_org_release16_menu_download_details'|translate}</a>
+{/if}
         </nav>
 
       </div>
@@ -347,6 +356,7 @@
     </div>
 </section>
 
+{if !$is_preview}
 <section class="container" id="download_details">
   <div class="row justify-content-center">
     <div class="col-11 col-md-10 dowload-other-versions">
@@ -406,3 +416,4 @@
     </div>
   </div>
 </section>
+{/if}
