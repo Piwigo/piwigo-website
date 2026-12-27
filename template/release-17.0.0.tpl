@@ -136,7 +136,6 @@
       </div>
 
       {* Macadamia theme (17.0.0beta1, section A) *}
-      {* TODO check that each caption matches the screenshot above it *}
       <div class="section-part justify-content-center text-center">
         <h2 class="h3" id="macadamia">{'pwg_org_release17_title_macadamia'|translate}<span
             class="badge badge-new icon-star-1">{'pwg_org_release17_new_badge'|translate}</span></h2>
@@ -333,7 +332,14 @@
             {'pwg_org_release17_tech_features_innodb_desc2'|translate}
           </p>
 
-          {* API: issues #981, #2626, #2628, #2629, #2638 *}
+          {* tag search: issues #2646, #2650. Album deletion: issue #2418 *}
+          <h3 class="h4">{'pwg_org_release17_tech_features_performance'|translate}</h3>
+          <p class="descriptive-text">{'pwg_org_release17_tech_features_performance_desc'|translate}
+            <br><br>
+            {'pwg_org_release17_tech_features_performance_desc2'|translate}
+          </p>
+
+          {* API: issues #981, #2626, #2628, #2629, #2638, #2642 *}
           <h3 class="h4" id="api">{'pwg_org_release17_tech_features_api'|translate}</h3>
           <p class="descriptive-text">{'pwg_org_release17_tech_features_api_desc'|translate}
             <br><br>
