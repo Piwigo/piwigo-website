@@ -206,7 +206,6 @@
         <img src="https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/05/20261205123750-240cd09b-la.png"
           class="screenshot">
 
-        {* TODO check the open beta conditions (100 photos per day) are still valid on release day *}
         <p class="sub-h3">{'pwg_org_release17_piwigo_ai_desc3'|translate}</p>
       </div>
 
