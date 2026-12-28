@@ -371,6 +371,11 @@ $specific_cases = array(
 		'text' => l10n('pcom_pricing_page_code_plugins_paragraph', $maintenance_plan['custom_feature_dev']),
 	),
 	array(
+		'icon' => 'icon-arrows-cw',
+		'title' => l10n('pcom_pricing_page_up_to_date_title'),
+		'text' => l10n('pcom_pricing_page_up_to_date_paragraph'),
+	),
+	array(
 		'icon' => 'icon-key',
 		'title' => l10n('pcom_pricing_page_ssh_title'),
 		'text' => l10n('pcom_pricing_page_ssh_paragraph'),
