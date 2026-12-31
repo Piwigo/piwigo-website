@@ -1,18 +1,15 @@
 <?php
 $porg_releases = array(
 
-  // TODO on release day: set released_on and md5sum, then set show_in_changelogs to true
-  // (false keeps 17.0.0 out of the "latest version" and product updates, while
-  // /release-17.0.0 can be previewed: without any download, with a message)
   '17.0.0' => array(
-    'released_on' => '2026-12-31 12:00:00',
-    'md5sum' => 'TODO',
+    'released_on' => '2026-12-31 16:45:00',
+    'md5sum' => 'e4c6797dc53e23f6fbc718547480ea58',
     'summary' => array('Macadamia theme', 'People', 'Piwigo AI'),
     'subtitle' => 'Macadamia theme, people, Piwigo AI.',
     'features' => array(),
     'bugs' => array(),
     'known_issues' => array(),
-    'show_in_changelogs' => false,
+    'show_in_changelogs' => true,
     // Medium size is enough: the product updates card displays it at 290x200
     'changelogs_image'=>'https://ressources.piwigo.com/i?/uploads/c/v/7/cv7jpz6hf8//2026/12/22/20261222135325-4c2591bd-me.webp',
     'languages' => array(
