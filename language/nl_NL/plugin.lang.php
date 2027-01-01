@@ -41,8 +41,7 @@ $lang['language_zh_HK'] = 'Hong-Kongs';
 $lang['language_zh_TW'] = 'Traditioneel Chinees';
 $lang['language_fr_CA'] = 'Frans Canadees';
 $lang['language_fr_FR'] = 'Frans';
-$lang['language_gl_ES'] = '
-Galicisch';
+$lang['language_gl_ES'] = 'Galicisch';
 $lang['language_he_IL'] = 'Hebreeuws';
 $lang['language_hr_HR'] = 'Kroatisch';
 $lang['language_hu_HU'] = 'Hongaars';
@@ -83,7 +82,6 @@ $lang['language_fi_FI'] = 'Fins';
 $lang['Latest news'] = 'Laatste nieuws';
 $lang['News'] = 'Nieuws';
 $lang['Support'] = 'Ondersteuning';
-Duurzame';
 $lang['language_af_ZA'] = 'Afrikaans';
 $lang['language_ar_EG'] = 'Arabisch/Egyptisch';
 $lang['Documentation'] = 'Documentatie';
